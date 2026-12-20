@@ -156,7 +156,7 @@ function qty(q, k) {
 // worded quantities come translated in the data
 const HE_QTY = (typeof QTY_HE !== 'undefined') ? QTY_HE : {};
 
-const state = { cat: 'all', gluten: 'all', flours: [], extras: [], q: '' };
+const state = { cat: 'all', gluten: 'all', src: 'all', flours: [], extras: [], q: '' };
 const sel = {}; // per recipe: {size, k}
 // Likes are kept on this device only (localStorage).
 let FAV = [];
@@ -180,6 +180,8 @@ function matches(r) {
   if (state.cat !== 'all' && r.cat !== state.cat) return false;
   if (state.gluten === 'gf' && !r.gf) return false;
   if (state.gluten === 'gluten' && r.gf) return false;
+  if (state.src === 'book' && r.source) return false;
+  if (state.src === 'web' && !r.source) return false;
   if (state.flours.length && !state.flours.some((f) => r.flours.includes(f))) return false;
   if (state.extras.length && !state.extras.some((e) => r.extras.includes(e))) return false;
   if (state.q && !qWords().every((vs) => vs.some((v) => hayOf(r).includes(v)))) return false;
@@ -203,7 +205,7 @@ const timeHe = (s, first) => {
 function home() {
   document.title = 'המתכונים של אבא';
   const list = RECIPES.filter(matches).sort((a, b) => FAV.includes(b.id) - FAV.includes(a.id) || (state.q ? nameHit(b) - nameHit(a) : 0));
-  const active = state.gluten !== 'all' || state.flours.length || state.extras.length;
+  const active = state.gluten !== 'all' || state.src !== 'all' || state.flours.length || state.extras.length;
   $('#app').innerHTML = `
   <div class="stack">
     <header>
@@ -218,7 +220,10 @@ function home() {
       ${CATS.map(([k, l]) => `<button class="chip" data-cat="${k}" aria-pressed="${state.cat === k}">${l}</button>`).join('')}
     </div>
     <details class="filters" ${active ? 'open' : ''}>
-      <summary>סינון: גלוטן, קמח, תוספות</summary>
+      <summary>סינון: מקור, גלוטן, קמח, תוספות</summary>
+      <div class="fgroup"><b>מקור המתכון</b><div class="chips">
+        ${[['all', 'הכל'], ['book', 'מהחוברת'], ['web', 'מאתרי אפייה']].map(([k, l]) => `<button class="fchip" data-src="${k}" aria-pressed="${state.src === k}">${l}</button>`).join('')}
+      </div></div>
       <div class="fgroup"><b>גלוטן</b><div class="chips">
         ${[['all', 'הכל'], ['gf', 'ללא גלוטן'], ['gluten', 'עם גלוטן']].map(([k, l]) => `<button class="fchip" data-gluten="${k}" aria-pressed="${state.gluten === k}">${l}</button>`).join('')}
       </div></div>
@@ -359,13 +364,14 @@ document.addEventListener('click', (e) => {
   const toggle = (arr, v) => (arr.includes(v) ? arr.filter((x) => x !== v) : [...arr, v]);
   if (d.cat) state.cat = d.cat;
   else if (d.gluten) state.gluten = d.gluten;
+  else if (d.src) state.src = d.src;
   else if (d.flour) state.flours = toggle(state.flours, d.flour);
   else if (d.extra) state.extras = toggle(state.extras, d.extra);
   else if (d.fav) {
     FAV = FAV.includes(d.fav) ? FAV.filter((x) => x !== d.fav) : [...FAV, d.fav]; saveFav();
     b.setAttribute('aria-pressed', FAV.includes(d.fav)); b.innerHTML = heart(FAV.includes(d.fav));
     return;
-  } else if (b.id === 'clear') Object.assign(state, { cat: 'all', gluten: 'all', flours: [], extras: [], q: '' });
+  } else if (b.id === 'clear') Object.assign(state, { cat: 'all', gluten: 'all', src: 'all', flours: [], extras: [], q: '' });
   else if (d.size || d.k) {
     const id = location.hash.match(/^#\/r\/(\d+)/)[1];
     if (d.size) sel[id].size = +d.size; else sel[id].k = +d.k;
