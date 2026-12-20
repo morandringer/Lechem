@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "lechem", "runtimeExecutable": "npx", "runtimeArgs": ["-y", "http-server", "-p", "4322", "-c-1"], "port": 4322 }
+  ]
+}

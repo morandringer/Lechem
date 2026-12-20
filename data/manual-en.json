@@ -1,0 +1,9087 @@
+[
+ {
+  "page": 30,
+  "section_notes": [
+   "Timer can be used for recipes with the clock symbol (4-13 hours)",
+   "Turn to P.38-43 for dough recipes",
+   "For addition of ingredients with *, see the instructions on P.14."
+  ]
+ },
+ {
+  "page": 30,
+  "section": "[1 Basic] [2 Basic Rapid] [3 Basic Raisin]",
+  "name": "White Loaf",
+  "menu": "1",
+  "crust": null,
+  "time": "4hr-4hr 5min",
+  "timer": true,
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "3/4 tsp",
+     "1 tsp",
+     "1 1/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "400 g",
+     "500 g",
+     "600 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp",
+     "1 1/2 tsp",
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "15 g",
+     "25 g",
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "280 mL",
+     "350 mL",
+     "400 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 30,
+  "section": "[1 Basic] [2 Basic Rapid] [3 Basic Raisin]",
+  "name": "Rapid White Loaf",
+  "menu": "2",
+  "crust": null,
+  "time": "1hr 55min-2hr",
+  "timer": false,
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "400 g",
+     "500 g",
+     "600 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp",
+     "1 1/2 tsp",
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "15 g",
+     "25 g",
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "280 mL",
+     "350 mL",
+     "410 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 30,
+  "section": "[1 Basic] [2 Basic Rapid] [3 Basic Raisin]",
+  "name": "Spicy Fruit Loaf",
+  "menu": "3",
+  "crust": null,
+  "time": "4hr",
+  "timer": false,
+  "sizes": [
+   "M"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "400 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "75 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Cinnamon",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Mixed Spice",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Eggs, medium",
+    "qty": [
+     "2"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "100 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Milk",
+    "qty": [
+     "100 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Mixed Dried Fruit",
+    "qty": [
+     "150 g"
+    ],
+    "mark": "*"
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 30,
+  "section": "[1 Basic] [2 Basic Rapid] [3 Basic Raisin]",
+  "name": "Cider Apple Bread",
+  "menu": "1",
+  "crust": null,
+  "time": "4hr-4hr 5min",
+  "timer": false,
+  "sizes": [
+   "M"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "500 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Apple, grated",
+    "qty": [
+     "1"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Ground White pepper",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Cider",
+    "qty": [
+     "300 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Rosemary",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 30,
+  "section": "[1 Basic] [2 Basic Rapid] [3 Basic Raisin]",
+  "name": "Apricot and Almond Loaf",
+  "menu": "3",
+  "crust": null,
+  "time": "4hr",
+  "timer": true,
+  "sizes": [
+   "L"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "400 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Ground Almonds",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "280 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Dried Apricots, chopped",
+    "qty": [
+     "100 g"
+    ],
+    "mark": "*"
+   },
+   {
+    "name": "Flaked Almonds",
+    "qty": [
+     "50 g"
+    ],
+    "mark": "*"
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 30,
+  "section": "[1 Basic] [2 Basic Rapid] [3 Basic Raisin]",
+  "name": "Milk Loaf",
+  "menu": "1",
+  "crust": null,
+  "time": "4hr-4hr 5min",
+  "timer": false,
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "3/4 tsp",
+     "1 tsp",
+     "1 1/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "400 g",
+     "500 g",
+     "600 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp",
+     "1 1/2 tsp",
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "15 g",
+     "25 g",
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Milk",
+    "qty": [
+     "290 mL",
+     "360 mL",
+     "430 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 30,
+  "section": "[1 Basic] [2 Basic Rapid] [3 Basic Raisin]",
+  "name": "Wheat Germ Loaf",
+  "menu": "1",
+  "crust": null,
+  "time": "4hr-4hr 5min",
+  "timer": true,
+  "sizes": [
+   "L"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 1/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "500 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oil",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 1/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Wheat Germ",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "350 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 30,
+  "section": "[1 Basic] [2 Basic Rapid] [3 Basic Raisin]",
+  "name": "Oat and Bran Loaf",
+  "menu": "1",
+  "crust": null,
+  "time": "4hr-4hr 5min",
+  "timer": true,
+  "sizes": [
+   "L"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "400 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oil",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 1/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Bran",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Porridge Oats",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "350 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 30,
+  "section": "[1 Basic] [2 Basic Rapid] [3 Basic Raisin]",
+  "name": "Pizza Loaf",
+  "menu": "3",
+  "crust": "Medium",
+  "time": "4hr",
+  "timer": true,
+  "sizes": [
+   "M"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "3/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "400 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oil",
+    "qty": [
+     "1 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oregano Dried",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "260 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Pepperoni, chopped",
+    "qty": [
+     "75 g"
+    ],
+    "mark": "*"
+   },
+   {
+    "name": "Stuffed Olives, chopped",
+    "qty": [
+     "75 g"
+    ],
+    "mark": "*"
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 30,
+  "section": "[1 Basic] [2 Basic Rapid] [3 Basic Raisin]",
+  "name": "5 Seeded Bread Loaf",
+  "menu": "3",
+  "crust": null,
+  "time": "4hr",
+  "timer": true,
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "3/4 tsp",
+     "1 tsp",
+     "1 1/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "400 g",
+     "475 g",
+     "550 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp",
+     "1 1/2 tsp",
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "15 g",
+     "25 g",
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sesame Seeds",
+    "qty": [
+     "1 tbsp",
+     "1 1/2 tbsp",
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Poppy Seeds",
+    "qty": [
+     "1 tbsp",
+     "1 1/2 tbsp",
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "280 mL",
+     "330 mL",
+     "380 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Linseeds",
+    "qty": [
+     "1 tbsp",
+     "1 1/2 tbsp",
+     "2 tbsp"
+    ],
+    "mark": "*"
+   },
+   {
+    "name": "Pumpkin Seeds",
+    "qty": [
+     "1 tbsp",
+     "1 1/2 tbsp",
+     "2 tbsp"
+    ],
+    "mark": "*"
+   },
+   {
+    "name": "Sunflower Seeds",
+    "qty": [
+     "1 tbsp",
+     "1 1/2 tbsp",
+     "2 tbsp"
+    ],
+    "mark": "*"
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 31,
+  "section_notes": [
+   "For addition of ingredients with *, see the instructions on P.14.",
+   "For addition of ingredients with star, follow programming instructions on P. 16."
+  ]
+ },
+ {
+  "page": 31,
+  "section": "[1 Basic] [2 Basic Rapid] [3 Basic Raisin]",
+  "name": "Brown Loaf",
+  "menu": "1",
+  "crust": null,
+  "time": "4hr-4hr 5min",
+  "timer": true,
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "3/4 tsp",
+     "1 tsp",
+     "1 1/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Brown Bread Flour",
+    "qty": [
+     "400 g",
+     "500 g",
+     "600 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp",
+     "1 1/2 tsp",
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "15 g",
+     "25 g",
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "280 mL",
+     "350 mL",
+     "400 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 31,
+  "section": "[1 Basic] [2 Basic Rapid] [3 Basic Raisin]",
+  "name": "Rapid Brown Loaf",
+  "menu": "2",
+  "crust": null,
+  "time": "1hr 55min-2hr",
+  "timer": false,
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Brown Bread Flour",
+    "qty": [
+     "400 g",
+     "500 g",
+     "600 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp",
+     "1 1/2 tsp",
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "15 g",
+     "25 g",
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "280 mL",
+     "350 mL",
+     "400 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 31,
+  "section": "[1 Basic] [2 Basic Rapid] [3 Basic Raisin]",
+  "name": "Malted Fruit Loaf",
+  "menu": "3",
+  "crust": null,
+  "time": "4hr",
+  "timer": true,
+  "sizes": [
+   "L"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "500 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 1/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Malt Extract",
+    "qty": [
+     "3 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "320 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sultanas",
+    "qty": [
+     "150 g"
+    ],
+    "mark": "*"
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 31,
+  "section": "[1 Basic] [2 Basic Rapid] [3 Basic Raisin]",
+  "name": "Curry and Mango Loaf",
+  "menu": "1",
+  "crust": null,
+  "time": "4hr-4hr 5min",
+  "timer": true,
+  "sizes": [
+   "M"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "3/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Brown Bread Flour",
+    "qty": [
+     "400 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "15 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Curry Paste",
+    "qty": [
+     "3 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Mango Chutney",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "270 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 31,
+  "section": "[1 Basic] [2 Basic Rapid] [3 Basic Raisin]",
+  "name": "Cheese and Bacon Loaf",
+  "menu": "3",
+  "crust": null,
+  "time": "4hr",
+  "timer": true,
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "3/4 tsp",
+     "1 tsp",
+     "1 1/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "400 g",
+     "475 g",
+     "550 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp",
+     "1 1/2 tsp",
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Cheddar Cheese, grated",
+    "qty": [
+     "50 g",
+     "75 g",
+     "100 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "270 mL",
+     "320 mL",
+     "370 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Cooked Bacon, chopped",
+    "qty": [
+     "50 g",
+     "75 g",
+     "100 g"
+    ],
+    "mark": "*"
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 31,
+  "section": "[1 Basic] [2 Basic Rapid] [3 Basic Raisin]",
+  "name": "Fresh Yeast White Loaf",
+  "menu": "1",
+  "crust": null,
+  "time": "4hr-4hr 5min",
+  "timer": true,
+  "sizes": [
+   "L"
+  ],
+  "ingredients": [
+   {
+    "name": "Fresh Yeast",
+    "qty": [
+     "8 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "500 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oil",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 1/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "330 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 31,
+  "section": "[4 Rustic Artisan]",
+  "name": "Bacon and Cheese",
+  "menu": "4",
+  "crust": null,
+  "time": "4hr-4hr 5min",
+  "timer": true,
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "3/4 tsp",
+     "1 tsp",
+     "1 1/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "400 g",
+     "500 g",
+     "580 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp",
+     "1 1/2 tsp",
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "15 g",
+     "25 g",
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "280 mL",
+     "350 mL",
+     "400 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Cooked Bacon",
+    "qty": [
+     "50 g",
+     "65 g",
+     "75 g"
+    ],
+    "mark": "*"
+   },
+   {
+    "name": "Additional Cheese (cut into 1 cm cubes)",
+    "qty": [
+     "50 g",
+     "60 g",
+     "75 g"
+    ],
+    "mark": "beep"
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 31,
+  "section": "[4 Rustic Artisan]",
+  "name": "Mix Olive",
+  "menu": "4",
+  "crust": null,
+  "time": "4hr-4hr 5min",
+  "timer": true,
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "3/4 tsp",
+     "1 tsp",
+     "1 1/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "400 g",
+     "500 g",
+     "580 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp",
+     "1 1/2 tsp",
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "15 g",
+     "25 g",
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "280 mL",
+     "350 mL",
+     "400 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Mix Olive",
+    "qty": [
+     "100 g",
+     "125 g",
+     "150 g"
+    ],
+    "mark": "*"
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 31,
+  "section": "[4 Rustic Artisan]",
+  "name": "Sundried Tomato, Cheese and Tomato Juice",
+  "menu": "4",
+  "crust": null,
+  "time": "4hr-4hr 5min",
+  "timer": true,
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "3/4 tsp",
+     "1 tsp",
+     "1 1/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "400 g",
+     "500 g",
+     "580 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp",
+     "1 1/2 tsp",
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "15 g",
+     "25 g",
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "140 mL",
+     "175 mL",
+     "200 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Tomato Juice",
+    "qty": [
+     "140 mL",
+     "175 mL",
+     "200 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sundried Tomato",
+    "qty": [
+     "30 g",
+     "40 g",
+     "50 g"
+    ],
+    "mark": "*"
+   },
+   {
+    "name": "Additional Cheese (cut into 1 cm cubes)",
+    "qty": [
+     "70 g",
+     "85 g",
+     "100 g"
+    ],
+    "mark": "beep"
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 32,
+  "section_notes": [
+   "Timer can be used for recipes with the clock symbol (5-13 hours)",
+   "For addition of ingredients with *, see the instructions on P.14."
+  ]
+ },
+ {
+  "page": 32,
+  "section": "[5 Whole wheat] [6 Whole wheat Rapid] [7 Whole wheat Raisin]",
+  "name": "Wholemeal Loaf 100%",
+  "menu": "5",
+  "crust": null,
+  "time": "5hr",
+  "timer": true,
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "3/4 tsp",
+     "1 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Wholemeal Bread Flour",
+    "qty": [
+     "400 g",
+     "500 g",
+     "600 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp",
+     "1 1/2 tsp",
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "15 g",
+     "25 g",
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "300 mL",
+     "370 mL",
+     "430 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 32,
+  "section": "[5 Whole wheat] [6 Whole wheat Rapid] [7 Whole wheat Raisin]",
+  "name": "Wholemeal Loaf 70%",
+  "menu": "5",
+  "crust": null,
+  "time": "5hr",
+  "timer": true,
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "3/4 tsp",
+     "1 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Wholemeal Bread Flour",
+    "qty": [
+     "300 g",
+     "350 g",
+     "425 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "100 g",
+     "150 g",
+     "175 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp",
+     "1 1/2 tsp",
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "15 g",
+     "25 g",
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "300 mL",
+     "370 mL",
+     "430 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 32,
+  "section": "[5 Whole wheat] [6 Whole wheat Rapid] [7 Whole wheat Raisin]",
+  "name": "Wholemeal Loaf 50%",
+  "menu": "5",
+  "crust": null,
+  "time": "5hr",
+  "timer": true,
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "3/4 tsp",
+     "1 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Wholemeal Bread Flour",
+    "qty": [
+     "200 g",
+     "250 g",
+     "300 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "200 g",
+     "250 g",
+     "300 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp",
+     "1 1/2 tsp",
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "15 g",
+     "25 g",
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "300 mL",
+     "370 mL",
+     "430 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 32,
+  "section": "[5 Whole wheat] [6 Whole wheat Rapid] [7 Whole wheat Raisin]",
+  "name": "Rapid Wholemeal Loaf 100%",
+  "menu": "6",
+  "crust": null,
+  "time": "3hr",
+  "timer": false,
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 tsp",
+     "1 1/2 tsp",
+     "1 3/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Wholemeal Bread Flour",
+    "qty": [
+     "400 g",
+     "500 g",
+     "600 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp",
+     "1 1/2 tsp",
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "15 g",
+     "25 g",
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "300 mL",
+     "370 mL",
+     "430 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 32,
+  "section": "[5 Whole wheat] [6 Whole wheat Rapid] [7 Whole wheat Raisin]",
+  "name": "Rapid Wholemeal Loaf 70%",
+  "menu": "6",
+  "crust": null,
+  "time": "3hr",
+  "timer": false,
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Wholemeal Bread Flour",
+    "qty": [
+     "300 g",
+     "350 g",
+     "420 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "100 g",
+     "150 g",
+     "180 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp",
+     "1 1/2 tsp",
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "15 g",
+     "25 g",
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "300 mL",
+     "370 mL",
+     "430 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 32,
+  "section": "[5 Whole wheat] [6 Whole wheat Rapid] [7 Whole wheat Raisin]",
+  "name": "Rapid Wholemeal Loaf 50%",
+  "menu": "6",
+  "crust": null,
+  "time": "3hr",
+  "timer": false,
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Wholemeal Bread Flour",
+    "qty": [
+     "200 g",
+     "250 g",
+     "300 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "200 g",
+     "250 g",
+     "300 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp",
+     "1 1/2 tsp",
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "15 g",
+     "25 g",
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "300 mL",
+     "370 mL",
+     "430 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 32,
+  "section": "[5 Whole wheat] [6 Whole wheat Rapid] [7 Whole wheat Raisin]",
+  "name": "Olive Loaf",
+  "menu": "7",
+  "crust": null,
+  "time": "5hr",
+  "timer": true,
+  "sizes": [
+   "M"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "3/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Wholemeal Bread Flour",
+    "qty": [
+     "200 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "200 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oil",
+    "qty": [
+     "3 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oregano, dried",
+    "qty": [
+     "1 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "270 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Whole Black Olives, pitted",
+    "qty": [
+     "75 g"
+    ],
+    "mark": "*"
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 32,
+  "section": "[5 Whole wheat] [6 Whole wheat Rapid] [7 Whole wheat Raisin]",
+  "name": "Fresh Yeast Wholemeal Loaf 100%",
+  "menu": "5",
+  "crust": null,
+  "time": "5hr",
+  "timer": true,
+  "sizes": [
+   "L"
+  ],
+  "ingredients": [
+   {
+    "name": "Fresh Yeast",
+    "qty": [
+     "8 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Wholemeal Bread Flour",
+    "qty": [
+     "500 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oil",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 1/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "350 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 32,
+  "section": "[5 Whole wheat] [6 Whole wheat Rapid] [7 Whole wheat Raisin]",
+  "name": "Honey and Sunflower Loaf",
+  "menu": "7",
+  "crust": null,
+  "time": "5hr",
+  "timer": true,
+  "sizes": [
+   "L"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Wholemeal Bread Flour",
+    "qty": [
+     "250 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "250 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Honey",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 1/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "340 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sunflower Seeds",
+    "qty": [
+     "4 tbsp"
+    ],
+    "mark": "*"
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 32,
+  "section": "[5 Whole wheat] [6 Whole wheat Rapid] [7 Whole wheat Raisin]",
+  "name": "Pesto and Pine Nut Loaf",
+  "menu": "7",
+  "crust": null,
+  "time": "5hr",
+  "timer": true,
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "3/4 tsp",
+     "1 tsp",
+     "1 1/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Wholemeal Bread Flour",
+    "qty": [
+     "200 g",
+     "250 g",
+     "300 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "200 g",
+     "250 g",
+     "300 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp",
+     "1 1/2 tsp",
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Pesto",
+    "qty": [
+     "2 tbsp",
+     "3 tbsp",
+     "4 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "290 mL",
+     "360 mL",
+     "420 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Pine Nuts",
+    "qty": [
+     "75 g",
+     "100 g",
+     "125 g"
+    ],
+    "mark": "*"
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 32,
+  "section": "[5 Whole wheat] [6 Whole wheat Rapid] [7 Whole wheat Raisin]",
+  "name": "Maple and Pecan Nut Loaf",
+  "menu": "7",
+  "crust": null,
+  "time": "5hr",
+  "timer": true,
+  "sizes": [
+   "L"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "3/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Wholemeal Bread Flour",
+    "qty": [
+     "200 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "200 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "15 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Maple Syrup",
+    "qty": [
+     "3 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "280 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Pecan Nuts, chopped",
+    "qty": [
+     "75 g"
+    ],
+    "mark": "*"
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 33,
+  "section": "(section header on previous page)",
+  "name": "Spicy Fruit Loaf",
+  "menu": "7",
+  "crust": null,
+  "time": "5hr",
+  "timer": false,
+  "sizes": [
+   "M"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Wholemeal Bread Flour",
+    "qty": [
+     "400 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "75 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Cinnamon",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Mixed Spice",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Eggs, medium",
+    "qty": [
+     "2"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "110 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Milk",
+    "qty": [
+     "110 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Mixed Dried Fruit",
+    "qty": [
+     "150 g"
+    ],
+    "mark": "*"
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 33,
+  "section": "(section header on previous page)",
+  "name": "Seeded Wholemeal Loaf",
+  "menu": "7",
+  "crust": null,
+  "time": "5hr",
+  "timer": true,
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "3/4 tsp",
+     "1 tsp",
+     "1 1/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Wholemeal Bread Flour",
+    "qty": [
+     "400 g",
+     "475 g",
+     "550 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp",
+     "1 1/2 tsp",
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "15 g",
+     "25 g",
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sesame Seeds",
+    "qty": [
+     "1 tbsp",
+     "1 1/2 tbsp",
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Poppy Seeds",
+    "qty": [
+     "1 tbsp",
+     "1 1/2 tbsp",
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "300 mL",
+     "350 mL",
+     "390 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Linseeds",
+    "qty": [
+     "1 tbsp",
+     "1 1/2 tbsp",
+     "2 tbsp"
+    ],
+    "mark": "*"
+   },
+   {
+    "name": "Pumpkin Seeds",
+    "qty": [
+     "1 tbsp",
+     "1 1/2 tbsp",
+     "2 tbsp"
+    ],
+    "mark": "*"
+   },
+   {
+    "name": "Sunflower Seeds",
+    "qty": [
+     "1 tbsp",
+     "1 1/2 tbsp",
+     "2 tbsp"
+    ],
+    "mark": "*"
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 33,
+  "section": "(section header on previous page)",
+  "name": "Onion Loaf",
+  "menu": "5",
+  "crust": null,
+  "time": "5hr",
+  "timer": true,
+  "sizes": [
+   "M"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "3/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Wholemeal Bread Flour",
+    "qty": [
+     "300 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "100 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oil",
+    "qty": [
+     "1 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Onion, chopped and softened with 1 tsp oil",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Garlic Puree",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Creamed Horseradish",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "270 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 33,
+  "section": "(section header on previous page)",
+  "name": "Granary® Loaf",
+  "menu": "5",
+  "crust": null,
+  "time": "5hr",
+  "timer": true,
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "3/4 tsp",
+     "1 tsp",
+     "1 1/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Granary® Flour",
+    "qty": [
+     "400 g",
+     "500 g",
+     "600 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp",
+     "1 1/2 tsp",
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "15 g",
+     "25 g",
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "280 mL",
+     "340 mL",
+     "400 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 33,
+  "section": "(section header on previous page)",
+  "name": "Malted Brown Loaf",
+  "menu": "5",
+  "crust": null,
+  "time": "5hr",
+  "timer": true,
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "3/4 tsp",
+     "1 tsp",
+     "1 1/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Granary® Flour",
+    "qty": [
+     "250 g",
+     "300 g",
+     "350 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "150 g",
+     "200 g",
+     "250 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp",
+     "1 1/2 tsp",
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "15 g",
+     "25 g",
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "280 mL",
+     "350 mL",
+     "400 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 33,
+  "section": "(section header on previous page)",
+  "name": "Seeded Soya Loaf",
+  "menu": "7",
+  "crust": null,
+  "time": "5hr",
+  "timer": false,
+  "sizes": [
+   "M"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "300 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Soya Flour",
+    "qty": [
+     "100 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Poppy Seeds",
+    "qty": [
+     "3 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sesame Seeds",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "240 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Soya Milk",
+    "qty": [
+     "120 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Linseeds",
+    "qty": [
+     "50 g"
+    ],
+    "mark": "*"
+   },
+   {
+    "name": "Sunflower Seeds",
+    "qty": [
+     "1 tbsp"
+    ],
+    "mark": "*"
+   },
+   {
+    "name": "Pumpkin Seeds",
+    "qty": [
+     "1 tbsp"
+    ],
+    "mark": "*"
+   }
+  ],
+  "notes": [
+   "This loaf is made with strong white bread flour but benefits from the 5 hour cycle."
+  ],
+  "problems": []
+ },
+ {
+  "page": 33,
+  "section": "[8 Rye]",
+  "name": "Rye 100%",
+  "menu": "8",
+  "crust": null,
+  "time": "3hr 30min",
+  "timer": true,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "2 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Rye Flour",
+    "qty": [
+     "500 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oil",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "440 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 33,
+  "section": "[8 Rye]",
+  "name": "Rye and White",
+  "menu": "8",
+  "crust": null,
+  "time": "3hr 30min",
+  "timer": true,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Rye Flour",
+    "qty": [
+     "250 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "250 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oil",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "360 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 33,
+  "section": "[8 Rye]",
+  "name": "Rye and Wholemeal",
+  "menu": "8",
+  "crust": null,
+  "time": "3hr 30min",
+  "timer": true,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Rye Flour",
+    "qty": [
+     "250 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Wholemeal Bread Flour",
+    "qty": [
+     "250 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oil",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "380 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 33,
+  "section": "[8 Rye]",
+  "name": "Rye and Stout",
+  "menu": "8",
+  "crust": null,
+  "time": "3hr 30min",
+  "timer": true,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "2 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Rye Flour",
+    "qty": [
+     "500 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oil",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "220 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Guinness®/Stout",
+    "qty": [
+     "220 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 33,
+  "section": "[8 Rye]",
+  "name": "Seeded Rye",
+  "menu": "8",
+  "crust": null,
+  "time": "3hr 30min",
+  "timer": true,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "2 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Rye Flour",
+    "qty": [
+     "500 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oil",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Poppy Seeds",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Linseeds",
+    "qty": [
+     "3 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sunflower Seeds",
+    "qty": [
+     "3 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "430 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 33,
+  "section_notes": [
+   "Section [8 Rye] (rye flour): Remember to use the rye kneading blade (rye bread) for all these recipes.",
+   "The Raisin nut dispenser does not operate on the Rye program.",
+   "Put any additional ingredients directly into the bread pan at the start.",
+   "As a result of the consistency some flour may remain on the sides of the loaf, but this is normal.",
+   "Due to their consistency, the kneading blade will often become embedded in Rye Bread loaves. Wait for the loaf to cool (to avoid burning your hands), before removing the blade by pressing on the base of the loaf and manipulating it out gently to avoid damaging the loaf.",
+   "Timer can be used for recipes with this symbol (3hr 30min-13 hours).",
+   "For addition of ingredients with*, see the instructions on P.14."
+  ]
+ },
+ {
+  "page": 34,
+  "section": "[9 French]",
+  "name": "French",
+  "menu": "9",
+  "crust": null,
+  "time": "6hr",
+  "timer": true,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "400 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "15 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "300 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 34,
+  "section": "[9 French]",
+  "name": "Rustic French",
+  "menu": "9",
+  "crust": null,
+  "time": "6hr",
+  "timer": true,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "275 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Wholemeal Bread Flour",
+    "qty": [
+     "75 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Rye Flour",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "15 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "310 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 34,
+  "section": "[10 Rustic Sourdough]",
+  "name": "Rustic Sourdough",
+  "menu": "10",
+  "crust": null,
+  "time": "5hr",
+  "timer": true,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "320 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "3/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Yeast",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "130 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Stage 1 Sourdough starter : Menu '27' (24hr) (timer symbol). Turn to P. 18 for the recipe.",
+   "Stage 2 : Menu '10' (5hr) (timer symbol). Ingredients listed are for Stage 2."
+  ],
+  "problems": []
+ },
+ {
+  "page": 34,
+  "section": "[11 Italian]",
+  "name": "Easy Ciabatta",
+  "menu": "11",
+  "crust": null,
+  "time": "4hr 30min",
+  "timer": true,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "500 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Olive Oil",
+    "qty": [
+     "3 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "310 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 34,
+  "section": "[11 Italian]",
+  "name": "Green Pesto, Onion and Garlic",
+  "menu": "11",
+  "crust": null,
+  "time": "4hr 30min",
+  "timer": true,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "3/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "350 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Polenta",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Green Pesto",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Onion, chopped and softened with 1 tsp oil",
+    "qty": [
+     "75 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Garlic clove, finely chopped",
+    "qty": [
+     "2"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "250 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 34,
+  "section": "[11 Italian]",
+  "name": "Sundried Tomato and Parmesan",
+  "menu": "11",
+  "crust": null,
+  "time": "4hr 30min",
+  "timer": true,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "3/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "400 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Parmesan Cheese, grated",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sundried Tomatoes in Oil, chopped",
+    "qty": [
+     "75 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "270 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 34,
+  "section": "[11 Italian]",
+  "name": "Mushroom and Pancetta",
+  "menu": "11",
+  "crust": null,
+  "time": "4hr 30min",
+  "timer": true,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "3/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "400 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "15 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Cep Mushrooms, soaked",
+    "qty": [
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Pancetta, cooked and chopped",
+    "qty": [
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "280 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 34,
+  "section": "[11 Italian]",
+  "name": "Oregano and Olive",
+  "menu": "11",
+  "crust": null,
+  "time": "4hr 30min",
+  "timer": true,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "3/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "400 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Olive Oil",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oregano",
+    "qty": [
+     "1 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Black Olives, chopped",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "250 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 34,
+  "section": "[11 Italian]",
+  "name": "Three Cheeses",
+  "menu": "11",
+  "crust": null,
+  "time": "4hr 30min",
+  "timer": true,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "3/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "400 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Dolcelatte",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Parmesan Cheese,grated",
+    "qty": [
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Mozzarella",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "240 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 34,
+  "section": "[11 Italian]",
+  "name": "Tomato Focaccia",
+  "menu": "11",
+  "crust": null,
+  "time": "4hr 30min",
+  "timer": true,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "3/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "400 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Olive Oil",
+    "qty": [
+     "1 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Passata",
+    "qty": [
+     "150 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "120 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Green Pitted Olives",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sundried Tomatoes, chopped",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 34,
+  "section_notes": [
+   "[9 French] (white flour/wholemeal flour): Make bread with a crispy crust and texture. Timer can be used for recipes with this symbol (6-13 hours).",
+   "[11 Italian] (white flour): Make light bread for enjoying with pasta, etc. The Raisin nut dispenser does not operate on the Italian program. Put any additional ingredients directly into the bread pan at the start. Passata is a thick tomato sauce that is usually near the pasta sauces in supermarkets. Timer can be used for recipes with this symbol (4hr 30min-13 hours).",
+   "[12 Sandwich]: Make bread with a soft crust and texture. Timer can be used for recipes with this symbol (5-13 hours)."
+  ]
+ },
+ {
+  "page": 34,
+  "section": "[12 Sandwich]",
+  "name": "White Sandwich",
+  "menu": "12",
+  "crust": null,
+  "time": "5hr",
+  "timer": true,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "400 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "15 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "290 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 34,
+  "section": "[12 Sandwich]",
+  "name": "Brown Sandwich",
+  "menu": "12",
+  "crust": null,
+  "time": "5hr",
+  "timer": true,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Brown Bread Flour",
+    "qty": [
+     "400 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "15 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "290 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 34,
+  "section": "[12 Sandwich]",
+  "name": "Wholemeal Sandwich",
+  "menu": "12",
+  "crust": null,
+  "time": "5hr",
+  "timer": true,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Wholemeal Bread Flour",
+    "qty": [
+     "400 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "15 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "310 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 34,
+  "section": "[12 Sandwich]",
+  "name": "Granary® Sandwich",
+  "menu": "12",
+  "crust": null,
+  "time": "5hr",
+  "timer": true,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Granary® Flour",
+    "qty": [
+     "400 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "15 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "280 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 35,
+  "section": "[13 Brioche]",
+  "name": "Basic Brioche",
+  "menu": "13",
+  "crust": null,
+  "time": "3hr 30min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 1/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "400 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "4 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Skimmed Milk",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter (Cut into 2 cm cubes and keep in fridge)",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "180 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Egg, medium (beaten)",
+    "qty": [
+     "2 (100 g)"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Additional Butter (Cut into 1-2 cm cubes and keep in fridge)",
+    "qty": [
+     "70 g"
+    ],
+    "mark": "*"
+   }
+  ],
+  "notes": [
+   "For addition of ingredients with*, follow programming instructions on P. 15."
+  ],
+  "problems": []
+ },
+ {
+  "page": 35,
+  "section": "[13 Brioche]",
+  "name": "Panettone",
+  "menu": "13",
+  "crust": null,
+  "time": "3hr 30min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "400 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "4 1/2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter (Cut into 2 cm cubes and keep in fridge)",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Egg, medium (beaten)",
+    "qty": [
+     "2 (100 g)"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Milk",
+    "qty": [
+     "200 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Additional Butter (Cut into 1-2 cm cubes and keep in fridge)",
+    "qty": [
+     "70 g"
+    ],
+    "mark": "*"
+   },
+   {
+    "name": "Candied Orange Peel ; finely chopped",
+    "qty": [
+     "50 g"
+    ],
+    "mark": "*"
+   },
+   {
+    "name": "Sultanas",
+    "qty": [
+     "50 g"
+    ],
+    "mark": "*"
+   },
+   {
+    "name": "Currants",
+    "qty": [
+     "50 g"
+    ],
+    "mark": "*"
+   }
+  ],
+  "notes": [
+   "For addition of ingredients with*, follow programming instructions on P. 15."
+  ],
+  "problems": []
+ },
+ {
+  "page": 35,
+  "section": "[15 Speciality] [16 Speciality Raisin]",
+  "name": "Spelt White Bread",
+  "menu": "15",
+  "crust": null,
+  "time": "4hr 30min",
+  "timer": true,
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Spelt White Flour",
+    "qty": [
+     "400 g",
+     "500 g",
+     "600 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 1/2 tsp",
+     "2 tsp",
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 1/4 tsp",
+     "1 1/2 tsp",
+     "1 3/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "5 g",
+     "10 g",
+     "10 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "260 mL",
+     "340 mL",
+     "400 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 35,
+  "section": "[15 Speciality] [16 Speciality Raisin]",
+  "name": "Whole Spelt Bread",
+  "menu": "15",
+  "crust": null,
+  "time": "4hr 30min",
+  "timer": true,
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Spelt Wholegrain Flour",
+    "qty": [
+     "200 g",
+     "250 g",
+     "300 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Spelt White Flour",
+    "qty": [
+     "200 g",
+     "250 g",
+     "300 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 1/2 tsp",
+     "2 tsp",
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 1/4 tsp",
+     "1 1/2 tsp",
+     "1 3/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "butter",
+    "qty": [
+     "5 g",
+     "10 g",
+     "10 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "270 mL",
+     "350 mL",
+     "420 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 35,
+  "section": "[15 Speciality] [16 Speciality Raisin]",
+  "name": "Rye and Spelt",
+  "menu": "15",
+  "crust": null,
+  "time": "4hr 30min",
+  "timer": false,
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Spelt White Flour",
+    "qty": [
+     "275 g",
+     "350 g",
+     "425 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Rye Flour",
+    "qty": [
+     "125 g",
+     "150 g",
+     "175 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 1/2 tsp",
+     "2 tsp",
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 1/4 tsp",
+     "1 1/2 tsp",
+     "1 3/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "5 g",
+     "10 g",
+     "10 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Plain Yogurt",
+    "qty": [
+     "120 g",
+     "150 g",
+     "180 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "180 mL",
+     "230 mL",
+     "270 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 35,
+  "section": "[15 Speciality] [16 Speciality Raisin]",
+  "name": "Fruity Spelt",
+  "menu": "15",
+  "crust": null,
+  "time": "4hr 30min",
+  "timer": true,
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Spelt White Flour",
+    "qty": [
+     "400 g",
+     "500 g",
+     "600 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 1/2 tsp",
+     "2 tsp",
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 1/4 tsp",
+     "1 1/2 tsp",
+     "1 3/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "5 g",
+     "10 g",
+     "10 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Mixed Spice",
+    "qty": [
+     "2 tsp",
+     "2 1/2 tsp",
+     "3 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "270 mL",
+     "350 mL",
+     "400 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Mixed Dried Fruits",
+    "qty": [
+     "100 g",
+     "125 g",
+     "150 g"
+    ],
+    "mark": "*"
+   }
+  ],
+  "notes": [
+   "For addition of ingredients with*, see the instructions on P.14."
+  ],
+  "problems": []
+ },
+ {
+  "page": 35,
+  "section": "[15 Speciality] [16 Speciality Raisin]",
+  "name": "Rice and Spelt with Pine Nut and Fried Onion",
+  "menu": "16",
+  "crust": null,
+  "time": "4hr 30min",
+  "timer": true,
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Spelt White Flour",
+    "qty": [
+     "320 g",
+     "400 g",
+     "480 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Brown Rice Flour",
+    "qty": [
+     "80 g",
+     "100 g",
+     "120 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 1/2 tsp",
+     "2 tsp",
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 1/4 tsp",
+     "1 1/2 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "5 g",
+     "10 g",
+     "10 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "260 mL",
+     "340 mL",
+     "400 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Pine Nut",
+    "qty": [
+     "40 g",
+     "50 g",
+     "60 g"
+    ],
+    "mark": "*"
+   },
+   {
+    "name": "Fried Onion",
+    "qty": [
+     "3 tbsp",
+     "4 tbsp",
+     "5 tbsp"
+    ],
+    "mark": "*"
+   }
+  ],
+  "notes": [
+   "For addition of ingredients with*, see the instructions on P.14."
+  ],
+  "problems": []
+ },
+ {
+  "page": 35,
+  "section": "[15 Speciality] [16 Speciality Raisin]",
+  "name": "Lemon and Poppy Seed Spelt",
+  "menu": "15",
+  "crust": null,
+  "time": "4hr 30min",
+  "timer": true,
+  "sizes": [
+   "M",
+   "L",
+   "XL"
+  ],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 tsp",
+     "1 1/4 tsp",
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Spelt White Flour",
+    "qty": [
+     "400 g",
+     "500 g",
+     "600 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 1/2 tsp",
+     "2 tsp",
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 1/4 tsp",
+     "1 1/2 tsp",
+     "1 3/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "5 g",
+     "10 g",
+     "10 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Grated Zest from Lemon",
+    "qty": [
+     "1",
+     "1",
+     "1"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Lemon Juice",
+    "qty": [
+     "20 mL",
+     "20 mL",
+     "30 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Poppy Seed",
+    "qty": [
+     "2 tbsp",
+     "3 tbsp",
+     "3 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "250 mL",
+     "330 mL",
+     "380 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 35,
+  "section": "[17 Rustic Scone]",
+  "name": "Rustic Scone",
+  "menu": "17",
+  "crust": null,
+  "time": "1hr",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Plain Flour",
+    "qty": [
+     "200 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "160 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter (cut into 1 cm cubes)",
+    "qty": [
+     "60 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "2 Eggs and Milk",
+    "qty": [
+     "made to 160 mL of mixture"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Yogurt",
+    "qty": [
+     "60 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "40 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Baking Powder",
+    "qty": [
+     "10 g"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Method on page 24"
+  ],
+  "problems": []
+ },
+ {
+  "page": 36,
+  "section_notes": [
+   "[1 Basic] [14 Gluten Free] (gluten free bread mix / wheat free bread mix). Timer cannot be used.",
+   "The raisin nut dispenser does not operate on the Gluten Free program.",
+   "Put any additional ingredients directly into the bread pan at the start.",
+   "You can bake gluten free cakes following our recipes on P. 44-47 by substituting gluten free plain flour for standard plain flour. If self-raising flour is required also add 1 tsp of gluten free baking powder.",
+   "You can purchase gluten free bread mix at: Pharmacies; Health food shops; Major supermarkets.",
+   "Note: Making gluten free bread is very different from the normal way of producing bread in the Bread Maker. Please read through the guidelines on the right.",
+   "Please consult flour manufacturers for detailed information.",
+   "As a result of consistency some flour may remain on the sides of the loaf, but this is normal.",
+   "Wait for the loaf to cool before slicing it for the better performance.",
+   "Before making gluten free bread - Consult your doctor and follow the guidelines below! If you make gluten free bread as part of dietary therapy, it is important that you avoid cross-contamination with flour that does contain gluten. Please take particular care when washing the bread pan and the kneading blade, etc.",
+   "You can order extra bread pans and kneading blades at the following: Panasonic Accessory Shop: 0844 8443899; Direct Online: https://www.pas-europe.com",
+   "It is made differently to other types of bread! The order of putting in ingredients is different: Please put in the ingredients in the following order so that the gluten free bread mix is well mixed. (The wrong order may result in poor rising) -> Water, salt, fat -> gluten free bread mix",
+   "The outcome differs depending on the type of flour: The recipes on the right have been developed with particular types of bread mix, and so the final outcome may differ depending on the actual bread mix used. (There may be greater variation with wheat free bread mixes.)",
+   "If kneading blade becomes embedded in bread: Due to their consistency, the kneading blade will often become embedded in Gluten and Wheat Free Bread loaves. Wait for the loaf to cool (to avoid burning your hands), before removing the blade by pressing on the base of the loaf and manipulating it out gently to avoid damaging the loaf.",
+   "Consume within two days: Store your finished bread in a cool, dry place, and consume within two days. If you cannot finish it all in time, cut it into slices, place in a freezer bag and into the freezer.",
+   "Flavoured Gluten Free Loaves: Use one quantity of chosen mix and add the following ingredients to your bread pan to produce the loaf of your choice. Select Medium crust unless otherwise stated."
+  ]
+ },
+ {
+  "page": 36,
+  "section": "Flavoured Gluten Free Loaves",
+  "name": "Spicy Fruit Loaf",
+  "menu": "14",
+  "crust": "Medium",
+  "time": null,
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Mixed fruit",
+    "qty": [
+     "100 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Cinnamon",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Use one quantity of chosen gluten free mix; add these ingredients to the bread pan."
+  ],
+  "problems": []
+ },
+ {
+  "page": 36,
+  "section": "Flavoured Gluten Free Loaves",
+  "name": "Date & Raisin Loaf",
+  "menu": "14",
+  "crust": "Medium",
+  "time": null,
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Oranges, juice (made up to the quantity of water required, placed in the bread pan before gluten free mix)",
+    "qty": [
+     "2"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Mixed spice",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Dates, chopped",
+    "qty": [
+     "150 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Raisins",
+    "qty": [
+     "100 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oranges, rind",
+    "qty": [
+     "2"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Use one quantity of chosen gluten free mix; add these ingredients to the bread pan."
+  ],
+  "problems": []
+ },
+ {
+  "page": 36,
+  "section": "Flavoured Gluten Free Loaves",
+  "name": "Maple & Pecan Loaf",
+  "menu": "14",
+  "crust": "Medium",
+  "time": null,
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Maple syrup",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Pecans",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Use one quantity of chosen gluten free mix; add these ingredients to the bread pan."
+  ],
+  "problems": []
+ },
+ {
+  "page": 36,
+  "section": "Flavoured Gluten Free Loaves",
+  "name": "Five Seeds Loaf (Dark Crust)",
+  "menu": "14",
+  "crust": "Dark",
+  "time": null,
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Linseeds",
+    "qty": [
+     "1 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sesame seeds",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Pumpkin seeds",
+    "qty": [
+     "1 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Poppy seeds",
+    "qty": [
+     "1 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sunflower seeds",
+    "qty": [
+     "1 tbsp"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Use one quantity of chosen gluten free mix; add these ingredients to the bread pan."
+  ],
+  "problems": []
+ },
+ {
+  "page": 36,
+  "section": "Flavoured Gluten Free Loaves",
+  "name": "Sundried Tomato & Parmesan Loaf (Dark Crust)",
+  "menu": "14",
+  "crust": "Dark",
+  "time": null,
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Parmesan cheese, grated",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sundried tomatoes in oil, drained and chopped",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Use one quantity of chosen gluten free mix; add these ingredients to the bread pan."
+  ],
+  "problems": []
+ },
+ {
+  "page": 37,
+  "section": "Gluten Free Bread",
+  "name": "Glutafin Gluten Free Bread Mix",
+  "menu": "14",
+  "crust": "Dark",
+  "time": "1hr 55min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Tepid Water",
+    "qty": [
+     "400 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oil",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Bread Mix",
+    "qty": [
+     "500 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Yeast",
+    "qty": [
+     "3 tsp"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 37,
+  "section": "Gluten Free Bread",
+  "name": "Glutafin Gluten Free Fibre Bread Mix",
+  "menu": "14",
+  "crust": "Dark",
+  "time": "1hr 55min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Hot Water from the Kettle",
+    "qty": [
+     "200 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Cold Tap Water",
+    "qty": [
+     "200 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oil",
+    "qty": [
+     "1 1/2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Bread Mix",
+    "qty": [
+     "500 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Yeast",
+    "qty": [
+     "3 tsp"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 37,
+  "section": "Gluten Free Bread",
+  "name": "Juvela Bread Mixes",
+  "menu": "14",
+  "crust": "Dark",
+  "time": "1hr 55min",
+  "timer": false,
+  "sizes": [
+   "Gluten Free Mix",
+   "Fibre Mix"
+  ],
+  "ingredients": [
+   {
+    "name": "Water",
+    "qty": [
+     "400 mL",
+     "430 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1/2 tsp",
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oil",
+    "qty": [
+     "1 tbsp",
+     "1 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Bread Mix",
+    "qty": [
+     "500 g",
+     "500 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Yeast",
+    "qty": [
+     "2 tsp",
+     "2 tsp"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 37,
+  "section_notes": [
+   "Gluten and Wheat Free: Wheat Free bread is quite different from gluten free bread as it does not contain wheat starch. Some wheat free mixes are better suited to longer cycles. Please check all ingredients listing for computability with your diet. Barley contains gluten."
+  ]
+ },
+ {
+  "page": 37,
+  "section": "Gluten and Wheat Free",
+  "name": "Glutafin Gluten Free/Wheat Free",
+  "menu": "14",
+  "crust": "Dark",
+  "time": "1hr 55min",
+  "timer": false,
+  "sizes": [
+   "Bread Mix",
+   "Fibre Bread Mix"
+  ],
+  "ingredients": [
+   {
+    "name": "Tepid Water",
+    "qty": [
+     "450 mL",
+     "480 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oil",
+    "qty": [
+     "1 tbsp",
+     "1 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Bread Mix",
+    "qty": [
+     "500 g",
+     "500 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Yeast",
+    "qty": [
+     "3 tsp",
+     "3 tsp"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Size: Large"
+  ],
+  "problems": []
+ },
+ {
+  "page": 37,
+  "section": "Gluten and Wheat Free",
+  "name": "Juvela Bread Mixes (Harvest Mix Wheat Free)",
+  "menu": "14",
+  "crust": "Dark",
+  "time": "1hr 55min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Water",
+    "qty": [
+     "420 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oil",
+    "qty": [
+     "1 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Bread Mix",
+    "qty": [
+     "500 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Yeast",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 37,
+  "section": "Gluten and Wheat Free",
+  "name": "Gluten and Wheat Free Bread",
+  "menu": "1",
+  "crust": "Medium",
+  "time": "4hr",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Warm Water + 1 Egg + 1 Egg White made up to",
+    "qty": [
+     "430 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Melted Butter",
+    "qty": [
+     "60 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Cider Vinegar",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Brown Rice Flour",
+    "qty": [
+     "300 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Potato Starch",
+    "qty": [
+     "100 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Skimmed Milk Powder",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Xanthum Gum",
+    "qty": [
+     "1 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "The milk powder may be omitted."
+  ],
+  "problems": []
+ },
+ {
+  "page": 37,
+  "section": "Gluten and Wheat Free",
+  "name": "Doves Farm Gluten Free",
+  "menu": "14",
+  "crust": "Dark",
+  "time": "1hr 55min",
+  "timer": false,
+  "sizes": [
+   "Brown Bread Flour",
+   "White Bread Flour"
+  ],
+  "ingredients": [
+   {
+    "name": "Water",
+    "qty": [
+     "330 mL",
+     "320 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Cider Vinegar",
+    "qty": [
+     "1 tsp",
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Vegetable Oil",
+    "qty": [
+     "4 tbsp",
+     "4 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Egg, medium",
+    "qty": [
+     "1",
+     "1"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Medium Sized Egg, white",
+    "qty": [
+     "1",
+     "1"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Flour",
+    "qty": [
+     "450 g",
+     "450 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tbsp",
+     "1 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp",
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Yeast",
+    "qty": [
+     "2 tsp",
+     "2 tsp"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 37,
+  "section": "Gluten and Wheat Free",
+  "name": "Sainsbury's Free from Gluten and Wheat Free Bread Mix with Added Fibre",
+  "menu": "14",
+  "crust": "Dark",
+  "time": "1hr 55min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Water",
+    "qty": [
+     "440 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Vegetable Oil",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Bread Mix",
+    "qty": [
+     "500 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Yeast",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 38,
+  "section_notes": [
+   "Dough Recipes [19 Basic] [20 Basic Raisin] [21 Rustic Artisan] [22 Whole wheat] [23 Whole wheat Raisin] [24 Rye] [25 French] [26 Rustic Sourdough] [28 Pizza] [29 Brioche] [30 Speciality]. The Dough setting mixes and gives the dough it's first rising before you shape and bake it in your conventional oven. Timer cannot be used (except pizza).",
+   "Prepare your ingredients according to the recipe and select the correct menu. When your dough is ready, shape it, allow it to rise, and then bake it yourself.",
+   "The maximum load of the Bread Maker is 600 g (1 lb 5 oz). Dough recipes using 300 g (11 oz) of flour may be doubled.",
+   "When the DOUGH program has completed its operation, you may find that the prepared dough is easier to shape if it is tipped onto a lightly floured board before handling.",
+   "Example - making plain bread rolls. 1 Shaping: Dough can be shaped into round rolls, plaits, knots, French sticks, large or small cobs or put in a traditional loaf tin. (Rolls / Knot / Hedgehogs - Raisins, coat with a beaten egg)",
+   "2 Proving: Most recipes require the dough to be left to prove i.e. to be left to rise after shaping, before the final baking. Generally the dough should be left to prove in a warm place (at approximately 40C/105F) until the dough has doubled in size. Approximate proving time - Rolls 25 mins, Whole breads e.g. Panettone etc 50 mins. To prevent a hard dry skin forming, cover the dough with a large polythene bag or cover with lightly oiled cling film.",
+   "3 Glazing/Baking: Brush with milk, salted water, beaten egg or oil. Sprinkle with poppy seeds, sesame seeds. Bake following recipe guidelines.",
+   "Rolls - Select one of the following recipes and follow the method below. 1 Shape dough. 2 Place onto a greased baking tray and allow to prove until doubled in size. 3 Brush with beaten egg. 4 Bake in a preheated oven at 220C/425F/Gas Mark 7 for 10-15 mins or until golden brown."
+  ]
+ },
+ {
+  "page": 38,
+  "section": "[19 Basic] [20 Basic Raisin] [21 Rustic Artisan] [22 Whole wheat] [23 Whole wheat Raisin] [24 Rye] [25 French] [26 Rustic Sourdough] [28 Pizza] [29 Brioche] [30 Speciality]",
+  "name": "White Dough",
+  "menu": "19",
+  "crust": null,
+  "time": "2hr 20min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 1/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "600 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oil",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "350 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Rolls method: shape dough; place onto a greased baking tray and prove until doubled in size; brush with beaten egg; bake in preheated oven at 220C/425F/Gas Mark 7 for 10-15 mins or until golden brown."
+  ],
+  "problems": []
+ },
+ {
+  "page": 38,
+  "section": "[19 Basic] [20 Basic Raisin] [21 Rustic Artisan] [22 Whole wheat] [23 Whole wheat Raisin] [24 Rye] [25 French] [26 Rustic Sourdough] [28 Pizza] [29 Brioche] [30 Speciality]",
+  "name": "Brown Dough",
+  "menu": "19",
+  "crust": null,
+  "time": "2hr 20min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 1/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Brown Bread Flour",
+    "qty": [
+     "600 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oil",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "350 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Rolls method: shape dough; place onto a greased baking tray and prove until doubled in size; brush with beaten egg; bake in preheated oven at 220C/425F/Gas Mark 7 for 10-15 mins or until golden brown."
+  ],
+  "problems": []
+ },
+ {
+  "page": 38,
+  "section": "[19 Basic] [20 Basic Raisin] [21 Rustic Artisan] [22 Whole wheat] [23 Whole wheat Raisin] [24 Rye] [25 French] [26 Rustic Sourdough] [28 Pizza] [29 Brioche] [30 Speciality]",
+  "name": "Rustic Artisan Dough",
+  "menu": "21",
+  "crust": null,
+  "time": "2hr 20min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "500 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "30 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "350 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Cooked Bacon",
+    "qty": [
+     "65 g"
+    ],
+    "mark": "*"
+   },
+   {
+    "name": "Additional Cheese (cut into 1 cm cubes)",
+    "qty": [
+     "60 g"
+    ],
+    "mark": "beep"
+   }
+  ],
+  "notes": [
+   "Rolls method: shape dough; place onto a greased baking tray and prove until doubled in size; brush with beaten egg; bake in preheated oven at 220C/425F/Gas Mark 7 for 10-15 mins or until golden brown.",
+   "For addition of ingredients with *, place them in the raisin nut dispenser. (P.14)",
+   "For addition of ingredients with star symbol, follow programming instructions on P. 23."
+  ],
+  "problems": []
+ },
+ {
+  "page": 38,
+  "section": "[19 Basic] [20 Basic Raisin] [21 Rustic Artisan] [22 Whole wheat] [23 Whole wheat Raisin] [24 Rye] [25 French] [26 Rustic Sourdough] [28 Pizza] [29 Brioche] [30 Speciality]",
+  "name": "Wholemeal Dough 100%",
+  "menu": "22",
+  "crust": null,
+  "time": "3hr 15min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Wholemeal Bread Flour",
+    "qty": [
+     "600 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oil",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "380 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Rolls method: shape dough; place onto a greased baking tray and prove until doubled in size; brush with beaten egg; bake in preheated oven at 220C/425F/Gas Mark 7 for 10-15 mins or until golden brown."
+  ],
+  "problems": []
+ },
+ {
+  "page": 38,
+  "section": "[19 Basic] [20 Basic Raisin] [21 Rustic Artisan] [22 Whole wheat] [23 Whole wheat Raisin] [24 Rye] [25 French] [26 Rustic Sourdough] [28 Pizza] [29 Brioche] [30 Speciality]",
+  "name": "Wholemeal Dough 70%",
+  "menu": "22",
+  "crust": null,
+  "time": "3hr 15min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Wholemeal Bread Flour",
+    "qty": [
+     "425 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "175 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oil",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "370 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Rolls method: shape dough; place onto a greased baking tray and prove until doubled in size; brush with beaten egg; bake in preheated oven at 220C/425F/Gas Mark 7 for 10-15 mins or until golden brown."
+  ],
+  "problems": []
+ },
+ {
+  "page": 39,
+  "section": "[19 Basic] [20 Basic Raisin] [21 Rustic Artisan] [22 Whole wheat] [23 Whole wheat Raisin] [24 Rye] [25 French] [26 Rustic Sourdough] [28 Pizza] [29 Brioche] [30 Speciality]",
+  "name": "Wholemeal Dough 50%",
+  "menu": "22",
+  "crust": null,
+  "time": "3hr 15min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Wholemeal Bread Flour",
+    "qty": [
+     "300 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "300 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oil",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "370 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Rolls method: shape dough; place onto a greased baking tray and prove until doubled in size; brush with beaten egg; bake in preheated oven at 220C/425F/Gas Mark 7 for 10-15 mins or until golden brown."
+  ],
+  "problems": []
+ },
+ {
+  "page": 39,
+  "section": "[19 Basic] [20 Basic Raisin] [21 Rustic Artisan] [22 Whole wheat] [23 Whole wheat Raisin] [24 Rye] [25 French] [26 Rustic Sourdough] [28 Pizza] [29 Brioche] [30 Speciality]",
+  "name": "Granary Dough",
+  "menu": "22",
+  "crust": null,
+  "time": "3hr 15min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Granary Flour",
+    "qty": [
+     "600 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oil",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "350 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Rolls method: shape dough; place onto a greased baking tray and prove until doubled in size; brush with beaten egg; bake in preheated oven at 220C/425F/Gas Mark 7 for 10-15 mins or until golden brown."
+  ],
+  "problems": []
+ },
+ {
+  "page": 39,
+  "section": "[19 Basic] [20 Basic Raisin] [21 Rustic Artisan] [22 Whole wheat] [23 Whole wheat Raisin] [24 Rye] [25 French] [26 Rustic Sourdough] [28 Pizza] [29 Brioche] [30 Speciality]",
+  "name": "Rye Dough 100%",
+  "menu": "24",
+  "crust": null,
+  "time": "2hr",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Rye Flour",
+    "qty": [
+     "500 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oil",
+    "qty": [
+     "3 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "360 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Use kneading blade (rye bread).",
+   "Prove for 15 mins."
+  ],
+  "problems": []
+ },
+ {
+  "page": 39,
+  "section": "[19 Basic] [20 Basic Raisin] [21 Rustic Artisan] [22 Whole wheat] [23 Whole wheat Raisin] [24 Rye] [25 French] [26 Rustic Sourdough] [28 Pizza] [29 Brioche] [30 Speciality]",
+  "name": "French Sticks",
+  "menu": "25",
+  "crust": null,
+  "time": "3hr 35min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "250 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "15 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "150 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [],
+  "problems": []
+ },
+ {
+  "page": 39,
+  "section": "[19 Basic] [20 Basic Raisin] [21 Rustic Artisan] [22 Whole wheat] [23 Whole wheat Raisin] [24 Rye] [25 French] [26 Rustic Sourdough] [28 Pizza] [29 Brioche] [30 Speciality]",
+  "name": "Ciabatta (Stage 1 Culture)",
+  "menu": "28",
+  "crust": null,
+  "time": "45min",
+  "timer": true,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "175 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "200 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Method steps are listed with Stage 2."
+  ],
+  "problems": []
+ },
+ {
+  "page": 39,
+  "section": "[19 Basic] [20 Basic Raisin] [21 Rustic Artisan] [22 Whole wheat] [23 Whole wheat Raisin] [24 Rye] [25 French] [26 Rustic Sourdough] [28 Pizza] [29 Brioche] [30 Speciality]",
+  "name": "Ciabatta (Stage 2)",
+  "menu": "19",
+  "crust": null,
+  "time": "2hr 20min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "325 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Olive Oil",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "80 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "1 Put all culture ingredients in the bread pan and select menu 28.",
+   "2 Turn off at the start pad after 15 mins. (12 hours later)",
+   "3 Add all ingredients listed in stage 2 and select menu 19.",
+   "4 Divide dough into and roll each half out to a rough oblong loaf shape about 2.5 cm (1 in) thick.",
+   "5 Place on a greased baking tray and sprinkle with flour. Allow to prove at 40C/105F until doubled in size (approx. 20 mins).",
+   "6 Bake in a preheated oven at 220C/425F/Gas Mark 7 for 20-25 mins or until golden brown.",
+   "This dough can also be made as a loaf. Follow method for steps 1-3. Increase water on stage 2 from 80-110 mL and select menu 11."
+  ],
+  "problems": []
+ },
+ {
+  "page": 39,
+  "section": "[19 Basic] [20 Basic Raisin] [21 Rustic Artisan] [22 Whole wheat] [23 Whole wheat Raisin] [24 Rye] [25 French] [26 Rustic Sourdough] [28 Pizza] [29 Brioche] [30 Speciality]",
+  "name": "Rustic Sourdough Dough (Stage 2)",
+  "menu": "26",
+  "crust": null,
+  "time": "2hr 30min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "320 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "3/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Yeast",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "120 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Stage 1 Sourdough starter: Menu '27' (24hr). Turn to P. 18 for the recipe.",
+   "1 Tip the sourdough starter in the bread pan.",
+   "2 Add ingredients listed in stage 2 in the following order in the bread pan: strong white bread flour -> salt -> dry yeast (keep away from the salt) -> water (keep away from the dry yeast, pour water around the strong white bread flour).",
+   "3 Select menu 26 and Press Start.",
+   "4 Set your oven at 220C/425F/Gas Mark 7, bake in the oven for 10-15 minutes."
+  ],
+  "problems": []
+ },
+ {
+  "page": 39,
+  "section": "[19 Basic] [20 Basic Raisin] [21 Rustic Artisan] [22 Whole wheat] [23 Whole wheat Raisin] [24 Rye] [25 French] [26 Rustic Sourdough] [28 Pizza] [29 Brioche] [30 Speciality]",
+  "name": "Viennese Rolls",
+  "menu": "19",
+  "crust": null,
+  "time": "2hr 20min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "3/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "400 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "100 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Medium Sized Eggs, yolk",
+    "qty": [
+     "2"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Egg, medium",
+    "qty": [
+     "1"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Milk warmed",
+    "qty": [
+     "150 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Filling (jam or mincemeat)",
+    "qty": [
+     "1/2 jar"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Glaze (milk)",
+    "qty": [
+     "45 mL (3 tbsp)"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "1 Divide dough into 20 rolls.",
+   "2 Roll out each piece of dough to a square shape approximately 10 cm x 10 cm (4 in x 4 in) in size.",
+   "3 Place a teaspoon of filling in the centre of each piece of dough. Draw up the corners and edges to make a parcel. Repeat with all 20 rolls.",
+   "4 Place parcels in two 20 cm (8 in) greased cake tins, with the gathered side down. Glaze with milk and allow to prove at 40C/105F until doubled in size (approx. 20-30 mins).",
+   "5 Bake in a preheated oven at 190C/375F/Gas Mark 5 for 15-20 mins or until golden brown.",
+   "Serve just warm as a breakfast or tea-time treat."
+  ],
+  "problems": []
+ },
+ {
+  "page": 40,
+  "section": "Dough Recipes",
+  "name": "Rye and White Rolls",
+  "menu": "28",
+  "crust": null,
+  "time": "Stage 1: 45min; Stage 2: 2hr",
+  "timer": null,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Stage 1 Culture: Yeast",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Stage 1 Culture: Strong White Bread Flour",
+    "qty": [
+     "75 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Stage 1 Culture: Rye flour",
+    "qty": [
+     "150 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Stage 1 Culture: Water",
+    "qty": [
+     "200 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Stage 2: Yeast",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Stage 2: Rye Flour",
+    "qty": [
+     "150 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Stage 2: Strong White Bread Flour",
+    "qty": [
+     "100 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Stage 2: Sugar",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Stage 2: Oil",
+    "qty": [
+     "3 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Stage 2: Salt",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Stage 2: Water",
+    "qty": [
+     "60 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Stage 1 Culture: Menu '28' (45min), timer icon (clock) present.",
+   "Stage 2: Menu '24' (2hr), timer crossed-out (no timer).",
+   "1. Put all culture ingredients in the bread pan and select menu 28. Use kneading blade (rye bread).",
+   "2. Turn off at the start pad after 15 mins. (12 hours later)",
+   "3. Add all ingredients listed in stage 2 and select menu 24.",
+   "4. Divide dough into 12-15 pieces and shape into rolls.",
+   "5. Place on a greased baking tray and sprinkle with flour. Allow to prove at 40°C/105°F until doubled in size (approx. 20 mins).",
+   "6. Glaze with oil and bake in a preheated oven at 220°C/425°F/Gas Mark 7 for 10-15 mins or until golden brown.",
+   "This dough can also be made as a loaf. Follow method for steps 1-3. Increase water on stage 2 from 80-110 mL and select menu 11."
+  ],
+  "problems": [
+   "Printed text says 'Increase water on stage 2 from 80-110 mL' although stage 2 table lists 60 mL; transcribed as printed.",
+   "Menu 28 timer icon is a plain clock (timer usable); menu 24 crossed-out; single timer field set to null."
+  ]
+ },
+ {
+  "page": 40,
+  "section": "Dough Recipes",
+  "name": "Chelsea Buns",
+  "menu": "19",
+  "crust": null,
+  "time": "2hr 20min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "250 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Milk Powder",
+    "qty": [
+     "1 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Egg, medium",
+    "qty": [
+     "1"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "100 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Additional Ingredients: Butter",
+    "qty": [
+     "15 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Additional Ingredients: Mixed Dried Fruit",
+    "qty": [
+     "100 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Additional Ingredients: Soft Brown Sugar",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Additional Ingredients: Mixed Spice",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Enriched Dough: Menu '19' (2hr 20min).",
+   "1. Knead the dough lightly and roll out to an oblong 26 cm x 20 cm (10'' x 8'').",
+   "2. Mix together the mixed dried fruit, soft brown sugar and mixed spice. Brush the dough with melted butter and spread the fruit mixture on top. Roll up from the long edge and cut into 8-10 slices. Arrange in a greased 23 cm (9'') sandwich tin and allow to prove at 40°C/105°F until doubled in size (approx. 20 mins).",
+   "3. Bake in a preheated oven at 220°C/425°F/Gas Mark 7 for 15 mins or until golden brown.",
+   "4. Allow to cool. Drizzle with glace icing."
+  ],
+  "problems": []
+ },
+ {
+  "page": 40,
+  "section": "Dough Recipes",
+  "name": "Hot Cross Buns",
+  "menu": "20",
+  "crust": null,
+  "time": "2hr 20min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Enriched Dough Ingredients (above)",
+    "qty": [
+     "One batch"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Cinnamon",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Mixed Spice",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Mixed Dried Fruit",
+    "qty": [
+     "100 g"
+    ],
+    "mark": "*"
+   }
+  ],
+  "notes": [
+   "Menu '20' (2hr 20min).",
+   "1. Divide mixture into eight balls. Place on a lightly greased baking tray and allow to prove at 40°C/105°F until doubled in size (approx. 20 mins). Make a paste with approx. 2 tbsp flour mixed with 2 tbsp water and pipe a cross over the buns, or top with thin slices of shortcrust pastry.",
+   "2. Bake in a preheated oven at 220°C/425°F/Gas Mark 7 for 15-20 mins or until golden brown.",
+   "3. While still HOT, brush with a sugar glaze - 40 g (1 1/2 oz) sugar in 4 tbsp water, boiled until a syrup is reached - (approx. 5 mins).",
+   "For addition of ingredients with *, see the instructions on P.14."
+  ],
+  "problems": []
+ },
+ {
+  "page": 40,
+  "section": "Dough Recipes",
+  "name": "Wholemeal Walnut Rolls 70%",
+  "menu": "23",
+  "crust": null,
+  "time": "3hr 15min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Wholemeal Bread Flour",
+    "qty": [
+     "350 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "100 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Medium Oatmeal",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Maple Syrup",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oil",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "320 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Walnut",
+    "qty": [
+     "100 g"
+    ],
+    "mark": "*"
+   }
+  ],
+  "notes": [
+   "Menu '23' (3hr 15min).",
+   "1. Divide dough into 12 large rolls or 20 dinner rolls.",
+   "2. Place on a greased baking trays and sprinkle with flour. Allow to prove at 40°C/105°F until doubled in size (approx. 20 mins).",
+   "3. Bake in a preheated oven at 220°C/425°F/Gas Mark 7 for 12-15 mins or until golden brown.",
+   "For addition of ingredients with *, see the instructions on P.14."
+  ],
+  "problems": []
+ },
+ {
+  "page": 41,
+  "section": "Dough Recipes",
+  "name": "Croissants",
+  "menu": "19",
+  "crust": null,
+  "time": "2hr 20min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "300 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Egg, medium",
+    "qty": [
+     "1"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "150 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter chilled to add when rolling",
+    "qty": [
+     "150 g"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Menu '19' (2hr 20min).",
+   "1. Roll dough to 20 cm x 25 cm (8'' x 10'') rectangle.",
+   "2. Divide butter into three portions. Dot one portion over the top two thirds of the dough.",
+   "3. Fold the bottom one third up and the top one third down, sealing the edges with a rolling pin. Turn the dough so that the folded edge is on the side.",
+   "4. Roll out to an oblong, dot the second portion of butter and continue as before. Repeat with the third portion.",
+   "5. Cover and allow the dough to rest in the refrigerator for 30 mins.",
+   "6. Repeat the rollings three more times, cover and chill for 30 mins.",
+   "7. Roll out pastry and divide into four squares. Cut each square into two triangles. Reroll the each triangle long and thin.",
+   "8. Loosely roll up each triangle towards the point, finishing with tip underneath. Curve into a crescent shape.",
+   "9. Place on a greased baking tray. Allow to prove at 40°C/105°F until doubled in size (approx. 20 mins).",
+   "10. Brush with beaten egg and bake in a preheated oven at 220°C/425°F/Gas Mark 7 for 15 mins or until crisp and well browned."
+  ],
+  "problems": []
+ },
+ {
+  "page": 41,
+  "section": "Dough Recipes",
+  "name": "Soft Rolls/Baps",
+  "menu": "19",
+  "crust": null,
+  "time": "2hr 20min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "450 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Egg, medium",
+    "qty": [
+     "1"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "250 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Water marked ** in table: For a slightly denser roll try 125 mL water and 125 mL milk.",
+   "Method shared with Sweet Rolls/Buns below:",
+   "1. Choose one of the above recipes.",
+   "2. Place the ingredients into the bread pan in the order listed above.",
+   "3. Select menu 19.",
+   "4. Divide dough into 8-10 pieces and shape into baps.",
+   "5. Place on a greased baking tray and allow to prove at 40°C/105°F until doubled in size (approx. 20 mins).",
+   "6. Dust with flour.",
+   "7. Bake in a preheated oven at 220°C/425°F/Gas Mark 7 for 15 mins or until golden brown.",
+   "For devonshire splits, split bun and fill with cream and jam. Top with glace icing."
+  ],
+  "problems": []
+ },
+ {
+  "page": 41,
+  "section": "Dough Recipes",
+  "name": "Sweet Rolls/Buns Suitable for Devonshire Splits",
+  "menu": "19",
+  "crust": null,
+  "time": "2hr 20min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "450 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "75 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Egg, medium",
+    "qty": [
+     "1"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Milk",
+    "qty": [
+     "250 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "1. Choose one of the above recipes.",
+   "2. Place the ingredients into the bread pan in the order listed above.",
+   "3. Select menu 19.",
+   "4. Divide dough into 8-10 pieces and shape into baps.",
+   "5. Place on a greased baking tray and allow to prove at 40°C/105°F until doubled in size (approx. 20 mins).",
+   "6. Dust with flour.",
+   "7. Bake in a preheated oven at 220°C/425°F/Gas Mark 7 for 15 mins or until golden brown.",
+   "For devonshire splits, split bun and fill with cream and jam. Top with glace icing."
+  ],
+  "problems": []
+ },
+ {
+  "page": 42,
+  "section": "Dough Recipes",
+  "name": "Dough for Tear & Share Bread",
+  "menu": "19",
+  "crust": null,
+  "time": "2hr 20min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 1/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "550 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Olive Oil",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "310 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Base dough only; no method printed under this heading (see Olive, Picnic and Pepperoni Tear & Share Bread)."
+  ],
+  "problems": []
+ },
+ {
+  "page": 42,
+  "section": "Dough Recipes",
+  "name": "Olive Tear & Share Bread",
+  "menu": null,
+  "crust": null,
+  "time": null,
+  "timer": null,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Dough for Tear & Share Bread (above)",
+    "qty": [
+     "One batch"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Tapenade (green or black)",
+    "qty": [
+     "6 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Olives, chopped",
+    "qty": [
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Olive Oil",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "1. Roll dough out into a rectangular sheet 1 1/2 cm (1/2'') thick, approximately 24 cm x 46 cm (9'' x 18'').",
+   "2. Spread the Tapenade over the dough, sprinkle the chopped olives and drizzle with 1 tbsp of the oil. Roll up from the short end like a swiss roll.",
+   "3. Cut the dough into 4 cm (1 1/2'') slices with a sharp knife and place close together in a 20 cm (8'') round greased cake or flan tin, cut sides up.",
+   "4. Drizzle with the remaining tbsp of oil and allow to prove at 40°C/105°F until doubled in size (approx. 25 mins).",
+   "5. Bake in a preheated oven at 220°C/425°F/Gas Mark 7 for 15-20 mins or until golden brown.",
+   "Delicious served warm with tapas or pasta dishes."
+  ],
+  "problems": []
+ },
+ {
+  "page": 42,
+  "section": "Dough Recipes",
+  "name": "Pepperoni Tear & Share Bread",
+  "menu": null,
+  "crust": null,
+  "time": null,
+  "timer": null,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Dough for Tear & Share Bread (above)",
+    "qty": [
+     "One batch"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Tomato Puree or Sun Dried Tom Puree",
+    "qty": [
+     "4 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Pepperoni, chopped",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Mozarella Cheese, grated",
+    "qty": [
+     "100 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Dried Oregano or Basil",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Olive Oil",
+    "qty": [
+     "1 tbsp"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "1. Roll dough out into a rectangular sheet 1 1/2 cm (1/2'') thick, approximately 24 cm x 46 cm (9'' x 18'').",
+   "2. Spread the tomato puree over the dough and scatter the pepperoni and cheese. Roll up from the short end like a swiss roll.",
+   "3. Cut the dough into 4 cm (1 1/2'') slices with a sharp knife and place close together in a 20 cm (8'') round greased cake or flan tin, cut sides up.",
+   "4. Drizzle with the olive oil and sprinkle with the dried herbs and allow to prove at 40°C/105°F until doubled in size (approx. 25 mins).",
+   "5. Bake in a preheated oven at 220°C/425°F/Gas Mark 7 for 15-20 mins or until golden brown.",
+   "Delicious served warm with pasta dishes. Use sundried tomatoes in place of pepperoni for vegetarians."
+  ],
+  "problems": []
+ },
+ {
+  "page": 42,
+  "section": "Dough Recipes",
+  "name": "Picnic Tear & Share Bread",
+  "menu": null,
+  "crust": null,
+  "time": null,
+  "timer": null,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Dough for Tear & Share Bread (on the left)",
+    "qty": [
+     "One batch"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Grainy Mustard",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Cooked Ham, chopped",
+    "qty": [
+     "75 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Cheddar Cheese, grated",
+    "qty": [
+     "75 g"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "1. Roll dough out into a rectangular sheet 1 1/2 cm (1/2'') thick, approximately 24 cm x 46 cm (9'' x 18'').",
+   "2. Spread the mustard over the dough and scatter the ham and cheese-reserve a little of the cheese to sprinkle on top. Roll up from the short end like a swiss roll.",
+   "3. Cut the dough into 4 cm (1 1/2'') slices with a sharp knife and place close together in a 20 cm (8'') round greased cake or flan tin, cut sides up.",
+   "4. Sprinkle with the remaining cheese and allow to prove at 40°C/105°F until doubled in size (approx. 25 mins).",
+   "5. Bake in a preheated oven at 220°C/425°F/Gas Mark 7 for 15-20 mins or until golden brown.",
+   "Delicious served warm with soup or with a Ploughmans lunch."
+  ],
+  "problems": []
+ },
+ {
+  "page": 42,
+  "section": "Dough Recipes",
+  "name": "Spelt Table Roll",
+  "menu": "30",
+  "crust": null,
+  "time": "2hr 45min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 1/4 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Spelt White Flour",
+    "qty": [
+     "500 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "10 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water*",
+    "qty": [
+     "310 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "; for 8 rolls",
+   "*If in the hot room, use chilled water.",
+   "1. Divide dough into 8 rolls and rest them for 15 mins.",
+   "2. Shape the dough into rolls.",
+   "3. Place on a greased baking tray and allow to prove at 35°C/95°F until doubled in size.(approx.40 mins).",
+   "4. Make a cut on top of the dough and bake in oven at 220°C/425°F for 15-20 mins. (coupe)"
+  ],
+  "problems": [
+   "Water asterisk here is a footnote (chilled water), not a dispenser mark; mark left null."
+  ]
+ },
+ {
+  "page": 43,
+  "section": "Dough Recipes",
+  "name": "Brioche Dough (Chocolate Chip Brioche Roll)",
+  "menu": "29",
+  "crust": null,
+  "time": "1hr 50min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "400 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "4 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter (Cut into 2 cm cubes and keep in fridge)",
+    "qty": [
+     "70 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Egg (beaten)",
+    "qty": [
+     "3 (150 g)"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Milk",
+    "qty": [
+     "90 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Rum (dark)",
+    "qty": [
+     "15 mL (1 tbsp)"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Additional Butter (Cut into 1-2 cm cubes and keep in fridge)",
+    "qty": [
+     "50 g"
+    ],
+    "mark": "*"
+   },
+   {
+    "name": "Optional: Chocolate chips",
+    "qty": [
+     "120 g"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "; for 12 rolls",
+   "For addition of ingredients with*, follow programming instructions on P. 22.",
+   "1. Press the dough lightly to remove the gas.",
+   "2. Shape it round and wrap it with plastic wrap. Then rest it in the refrigerator for 20 mins. When you like to add chocolate chips, follow below instructions. (Optional): Roll the dough to 25 cm x 30 cm (10''x12''). Sprinkle chocolate chips and fold the bottom one third up and the top one third down. Then fold it in half. Rest the dough in the room temperature for 10 mins again. (Do not dry it.)",
+   "3. Press the dough lightly to remove the gas again, and divide it into 12 rolls.",
+   "4. Rest the dough in the room temperature for 10-15 mins. (Do not dry it out.)",
+   "5. Shape the dough and place them on a greased baking tray and allow to prove at 35°C/95°F for 30-40 mins.",
+   "6. Glaze and bake in oven at 180°C/356°F for 15-20 mins."
+  ],
+  "problems": []
+ },
+ {
+  "page": 43,
+  "section": "Dough Recipes",
+  "name": "Focaccia",
+  "menu": "28",
+  "crust": null,
+  "time": "45min",
+  "timer": true,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "300 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Olive Oil",
+    "qty": [
+     "1 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "170 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "1. Roll and pat the dough into a 30 cm x 25 cm (12'' x 10'') rectangle on a greased baking tray.",
+   "2. Make indentations over the whole dough using your fingertips.",
+   "3. Add one of the following toppings: 1 small red onion sliced and softened with 1 tsp olive oil and 1 tsp balsamic vinegar (Do this in a bowl covered in cling film in the microwave for 1-2 min); 2 tbsp chopped black or green olives; 2 chopped cloves of garlic, sea salt and cracked black pepper corns; 2 tbsp chopped sundried tomatoes.",
+   "4. Allow to prove at 40°C/105°F until doubled in size (approx. 30 mins).",
+   "5. Drizzle with olive oil and bake in a preheated oven at 190°C/375°F/Gas Mark 5 for 20-30 mins or until golden at the edges and cooked well in the centre.",
+   "Serve warm with pasta dishes."
+  ],
+  "problems": []
+ },
+ {
+  "page": 43,
+  "section": "Dough Recipes",
+  "name": "Pizza",
+  "menu": "28",
+  "crust": null,
+  "time": "45min",
+  "timer": true,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Yeast",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong White Bread Flour",
+    "qty": [
+     "300 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Olive Oil",
+    "qty": [
+     "1 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "170 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "1. Press out dough using the heel of your hand to a 25 cm (10'') circle or two 25 cm (10'') circles for thin and crispy base on a greased baking tray.",
+   "2. Allow to prove at 40°C/105°F until doubled in size (approx. 20 mins).",
+   "3. Add topping of your choice and bake in a preheated oven at 220°C/425°F/Gas Mark 7 for 15-20 mins, depending on amount of topping.",
+   "To freeze pizza bases follow method to step 2 and bake without toppings for 5 mins. Allow to cool, freeze. To use remove from freezer immediately add topping (not too much) and bake as above step 3."
+  ],
+  "problems": []
+ },
+ {
+  "page": 44,
+  "section_notes": [
+   "[18 Bake only] Bake cakes and teabreads.",
+   "Timer cannot be used (crossed-out clock icon)",
+   "Use menu 18 for these recipes.",
+   "This menu is not suitable for all types of cake, such as Victoria sandwich or those that require going into a hot oven.",
+   "Always use our tablespoon and teaspoon measure in these recipes.",
+   "The cake is made according to the recipe in a separate mixing bowl and then baked inside the bread pan. Mix the ingredients in a bowl. Line the bottom and sides of the bread pan with baking parchment and pour in the mixture. Make sure that the kneading blade is removed from the bread pan before the cake mixture is added. Ensure that the cake mixture is kept inside the baking parchment. Set the Bread Maker. (P. 26) The maximum baking time is 1 hour 30 mins."
+  ]
+ },
+ {
+  "page": 44,
+  "section": "[18 Bake only]",
+  "name": "Apple and Ginger Cake",
+  "menu": "18",
+  "crust": null,
+  "time": "1hr 5min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Butter",
+    "qty": [
+     "100 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Golden Syrup",
+    "qty": [
+     "200 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Self Raising Flour",
+    "qty": [
+     "300 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Baking Powder",
+    "qty": [
+     "3 mL (1/2 tsp)"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Ground Cinnamon",
+    "qty": [
+     "3 mL (1/2 tsp)"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Ground Cloves",
+    "qty": [
+     "3 mL (1/2 tsp)"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Medium Sized Eggs, beaten",
+    "qty": [
+     "2"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Tart Dessert Apples e.g. Granny Smiths, grated",
+    "qty": [
+     "2"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Preserved Stem Ginger, drained and finely chopped",
+    "qty": [
+     "75 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Demerara Sugar",
+    "qty": [
+     "1 1/2 tbsp"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Warm the butter and syrup until just melted. This can be done on the hob or in the microwave oven. (High power for 1 min).",
+   "Sieve the flour, baking powder and spices into a bowl. Add the syrup mixture and the beaten eggs.",
+   "Add the grated apple and the chopped ginger and mix well.",
+   "Remove the kneading blade from the bread pan and line the bottom and sides with baking parchment.",
+   "Place the mixture in the bread pan, being careful to ensure that the mixture is inside the baking parchment.",
+   "Carefully sprinkle the Demerara sugar on top of the mixture.",
+   "Select menu 18 and enter 1hr 5 mins on the timer.",
+   "After baking test with a skewer to see if the cake is cooked. If the cake does require extra time, select menu 18 again and enter a further 3-5 mins on the timer. If it is still just slightly sticky this will cook through during the stand period.",
+   "Take the bread pan out of the Bread Maker using oven gloves. Leave to stand for 5-10 mins before removing from the bread pan and allowing to cool."
+  ],
+  "problems": []
+ },
+ {
+  "page": 44,
+  "section": "[18 Bake only]",
+  "name": "Banana and Walnut Loaf",
+  "menu": "18",
+  "crust": null,
+  "time": "55min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Soft Light Brown Sugar",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "75 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Egg, medium",
+    "qty": [
+     "1"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Plain Flour",
+    "qty": [
+     "225 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Baking Powder",
+    "qty": [
+     "2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Grated Rind",
+    "qty": [
+     "1 lemon"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Lemon Juice",
+    "qty": [
+     "1 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Medium Bananas, peeled & mashed",
+    "qty": [
+     "4"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Walnuts, roughly chopped",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Walnuts, finely chopped",
+    "qty": [
+     "15 g"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Cream the butter and sugar together until soft then beat in the egg.",
+   "Add the sieved flour and baking powder together with the lemon rind and juice.",
+   "Add the mashed bananas and the roughly chopped walnuts and mix to a soft consistency.",
+   "Remove the kneading blade from the bread pan and line the bottom and sides with baking parchment.",
+   "Place the mixture in the bread pan, being careful to ensure that the mixture is inside the baking parchment.",
+   "Carefully sprinkle the finely chopped walnuts on top of the mixture.",
+   "Select menu 18 and enter 55 mins on the timer.",
+   "After baking test with a skewer to see if the cake is cooked. If the cake does require extra time, select menu 18 again and enter a further 3-5 mins on the timer. If it is still just slightly sticky this will cook through during the stand period.",
+   "Take the bread pan out of the Bread Maker using oven gloves. Leave to stand for 5-10 mins before removing from the bread pan and allowing to cool.",
+   "Delicious spread with butter."
+  ],
+  "problems": []
+ },
+ {
+  "page": 45,
+  "section": "[18 Bake only]",
+  "name": "Boozy Cake",
+  "menu": "18",
+  "crust": null,
+  "time": "55min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Butter",
+    "qty": [
+     "125 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Mixed Dried Fruit",
+    "qty": [
+     "300 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Light Brown Soft Sugar",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Juice of 1 Orange",
+    "qty": [
+     "45 mL (3 tbsps)"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Zest of 1 Orange",
+    "qty": [
+     ""
+    ],
+    "mark": null
+   },
+   {
+    "name": "Guinness or Caffreys",
+    "qty": [
+     "120 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Bicarbonate of Soda",
+    "qty": [
+     "5 mL (1 tsp)"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Medium Sized Eggs, beaten",
+    "qty": [
+     "2"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Plain Flour",
+    "qty": [
+     "200 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Mixed Spice",
+    "qty": [
+     "8 mL (1 1/2 tsp)"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Topping (flaked almonds)",
+    "qty": [
+     "15 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Topping (demerara sugar)",
+    "qty": [
+     "15 g"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Heat the butter, dried fruit, sugar, juice and zest of an orange and Guinness together until the fruit plumps up. This can be done on the hob by bringing the ingredients to the boil, stirring and then simmering for 10-15 mins or heating in the microwave oven on High power for 8 mins, stirring twice.",
+   "Leave to cool for 10 mins, then stir in the bicarbonate of soda, this will make the mixture foam.",
+   "Stir in the eggs, flour and mixed spice, and mix well.",
+   "Remove the kneading blade from the bread pan and line the bottom and sides with baking parchment.",
+   "Place the mixture into the bread pan, being careful to ensure that the mixture is inside the baking parchment.",
+   "Sprinkle the flaked almonds and demerara on the top of the mixture.",
+   "Select menu 18 and enter 55 mins on the timer.",
+   "After baking test with a skewer to see if the cake is cooked. If the cake does require extra time, select menu 18 again and enter a further 3-5 mins on the timer. If it is still just slightly sticky this will cook through during the stand period.",
+   "Take the bread pan out of the Bread Maker using oven gloves. Leave to stand for 5-10 mins before removing from the bread pan and allowing to cool."
+  ],
+  "problems": [
+   "Zest of 1 Orange row has no printed quantity (shares cell with Juice of 1 Orange: 45 mL); Guinness/Caffreys are registered marks"
+  ]
+ },
+ {
+  "page": 45,
+  "section": "[18 Bake only]",
+  "name": "Gingerbread",
+  "menu": "18",
+  "crust": null,
+  "time": "45min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Demerara Sugar",
+    "qty": [
+     "25 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "75 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Golden Syrup",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Black Treacle",
+    "qty": [
+     "75 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Plain Flour",
+    "qty": [
+     "225 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Ground Ginger",
+    "qty": [
+     "8 mL (1 1/2 tsp)"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Baking Powder",
+    "qty": [
+     "8 mL (1 1/2 tsp)"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Bicarbonate of Soda",
+    "qty": [
+     "3 mL (1/2 tsp)"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "3 mL (1/2 tsp)"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Milk",
+    "qty": [
+     "150 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Medium Sized Egg, beaten",
+    "qty": [
+     "1"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Warm sugar, butter, golden syrup and treacle together until just melted. This can be done on the hob or in the microwave oven (High power for 1min).",
+   "Stir in all of the sieved dry ingredients.",
+   "Mix in the milk and the beaten egg.",
+   "Beat thoroughly with a wooden spoon.",
+   "Remove the kneading blade from the bread pan and line the bottom and sides with baking parchment.",
+   "Place the mixture into the bread pan, being careful to ensure that the mixture is inside the baking parchment.",
+   "Select menu 18 and enter 45 mins on the timer.",
+   "After baking test with a skewer to see if the cake is cooked. If the cake does require extra time, select menu 18 again and enter a further 3-5 mins on the timer. If it is still just slightly sticky this will cook through during the stand period.",
+   "Take the bread pan out of the Bread Maker using oven gloves. Leave to stand for 5-10 mins before removing from the bread pan and allowing to cool."
+  ],
+  "problems": []
+ },
+ {
+  "page": 45,
+  "section": "[18 Bake only]",
+  "name": "Fruit Tea Bread",
+  "menu": "18",
+  "crust": null,
+  "time": "1hr 15min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Mixed Dried Fruit",
+    "qty": [
+     "350 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Chopped Dates",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Chopped Walnuts",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Chopped Cherries",
+    "qty": [
+     "100 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong tea",
+    "qty": [
+     "300 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "75 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Medium Sized Eggs, beaten",
+    "qty": [
+     "3"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Plain Flour",
+    "qty": [
+     "250 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Bicarbonate of Soda",
+    "qty": [
+     "5 mL (1 tsp)"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Place the fruit, dates, walnuts, cherries, strong tea and butter together and heat until the fat has melted and the liquid is hot. This can be done on the hob or in the microwave oven. (High power for 3-4 mins)",
+   "Allow to cool slightly, then add eggs, flour and the bicarbonate of soda. Mix well.",
+   "Remove the kneading blade from the bread pan and line the bottom and sides with baking parchment.",
+   "Remove the kneading blade from the bread pan and line the bottom and sides with baking parchment.",
+   "Place the mixture into the bread pan, being careful to ensure that the mixture is inside the baking parchment.",
+   "Select menu 18 and enter 1hr 15 mins on the timer.",
+   "After baking test with a skewer to see if the cake is cooked. If the cake does require extra time, select menu 18 again and enter a further 3-5 mins on the timer. If it is still just slightly sticky this will cook through during the stand period.",
+   "Take the bread pan out of the Bread Maker using oven gloves. Leave to stand for 5-10 mins before removing from the bread pan and allowing to cool."
+  ],
+  "problems": []
+ },
+ {
+  "page": 46,
+  "section": "[18 Bake only]",
+  "name": "Hazelnut and Honey Loaf",
+  "menu": "18",
+  "crust": null,
+  "time": "1hr",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Butter",
+    "qty": [
+     "175 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Dark Brown Sugar",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Honey",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Eggs, medium",
+    "qty": [
+     "3"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Hazelnuts, finely chopped",
+    "qty": [
+     "100 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Self Raising Flour",
+    "qty": [
+     "225 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Milk",
+    "qty": [
+     "60 mL (4 tbsp)"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Topping (chocolate & hazelnut spread)",
+    "qty": [
+     "100 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Topping (cream cheese)",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Cream the butter, sugar and honey together until soft and fluffy.",
+   "Add the eggs one at a time, beating well after each addition. Stir in the hazelnuts.",
+   "Fold in the flour and mix to a soft consistency with the milk.",
+   "Remove the kneading blade from the bread pan and line the bottom and sides with baking parchment.",
+   "Place the mixture in the bread pan, being careful to ensure that the mixture is inside the baking parchment.",
+   "Select menu 18 and enter 1 hr on the timer.",
+   "After baking test with a skewer to see if the cake is cooked. If the cake does require extra time, select menu 18 again and enter a further 3-5 mins on the timer. If it is still just slightly sticky this will cook through during the stand period.",
+   "Take the bread pan out of the Bread Maker using oven gloves. Leave to stand for 5-10 mins before removing from the bread pan and allowing to cool.",
+   "Beat the chocolate spread and cream cheese together and spread on the top of the cooled loaf."
+  ],
+  "problems": []
+ },
+ {
+  "page": 46,
+  "section": "[18 Bake only]",
+  "name": "Coffee & Pecan Nut Cake",
+  "menu": "18",
+  "crust": null,
+  "time": "1hr",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Butter",
+    "qty": [
+     "225 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Light Muscovado Sugar",
+    "qty": [
+     "100 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Eggs, medium",
+    "qty": [
+     "3"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Pecan Nuts, finely chopped",
+    "qty": [
+     "75 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Self Raising Flour",
+    "qty": [
+     "225 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Baking Powder",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strong Fresh Coffee",
+    "qty": [
+     "2-3 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Optional Icing: Mascarpone Cheese",
+    "qty": [
+     "150 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Optional Icing: Icing Sugar",
+    "qty": [
+     "100 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Optional Icing: Strong Fresh Coffee",
+    "qty": [
+     "1 tbsp"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Cream the butter and sugar together until soft and fluffy.",
+   "Add the eggs one at a time, beating well after each addition. Stir in the Pecan nuts.",
+   "Fold in the flour and baking powder, and mix to a soft consistency with the coffee.",
+   "Remove the kneading blade from the bread pan and line the bottom and sides with baking parchment.",
+   "Place the mixture in the bread pan, being careful to ensure that the mixture is inside the baking parchment.",
+   "Select menu 18 and enter 1 hr on the timer.",
+   "After baking test with a skewer to see if the cake is cooked. If the cake does require extra time, select menu 18 again and enter a further 3-5 mins on the timer. If it is still just slightly sticky this will cook through during the stand period.",
+   "Take the bread pan out of the Bread Maker using oven gloves. Leave to stand for 5-10 mins before removing from the bread pan and allowing to cool.",
+   "Beat the mascarpone cheese and icing sugar together with the coffee and spread on the top of the cooled loaf."
+  ],
+  "problems": []
+ },
+ {
+  "page": 46,
+  "section": "[18 Bake only]",
+  "name": "Cherry & Marzipan Cake",
+  "menu": "18",
+  "crust": null,
+  "time": "1hr",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Golden Caster Sugar",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter",
+    "qty": [
+     "175 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Eggs, medium",
+    "qty": [
+     "3"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Self Raising Flour",
+    "qty": [
+     "225 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Glace Cherries, chopped",
+    "qty": [
+     "100 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Marzipan, grated",
+    "qty": [
+     "75 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Milk",
+    "qty": [
+     "60 mL (4 tbsp)"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Toasted, Flaked Almonds",
+    "qty": [
+     "15 g"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Cream the butter and sugar together until soft then beat in the eggs, one at a time.",
+   "Add the flour with the cherries and grated marzipan, mix well with the milk to a soft consistency.",
+   "Remove the kneading blade from the bread pan and line the bottom and sides with baking parchment.",
+   "Place the mixture in the bread pan, being careful to ensure that the mixture is inside the baking parchment.",
+   "Carefully sprinkle the toasted almonds on top of the mixture.",
+   "Select menu 18 and enter 1hr on the timer.",
+   "After baking test with a skewer to see if the cake is cooked. If the cake does require extra time, select menu 18 again and enter a further 3-5 mins on the timer. If it is still just slightly sticky this will cook through during the stand period.",
+   "Take the bread pan out of the Bread Maker using oven gloves. Leave to stand for 5-10 mins before removing from the bread pan and allowing to cool."
+  ],
+  "problems": []
+ },
+ {
+  "page": 47,
+  "section": "[18 Bake only]",
+  "name": "Soda Bread",
+  "menu": "18",
+  "crust": null,
+  "time": "50min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Plain Flour",
+    "qty": [
+     "400 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Bicarbonate of Soda",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1/2 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Buttermilk",
+    "qty": [
+     "270 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Milk",
+    "qty": [
+     "30 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Sieve the flour and bicarbonate of soda into a bowl and mix well. Then add sugar and salt.",
+   "Add the buttermilk and milk, mixing quickly to form a soft dough.",
+   "Remove the kneading blade from the bread pan and line the bottom and sides with baking parchment.",
+   "Place the mixture into the bread pan, being careful to ensure that the mixture is inside the baking parchment.",
+   "Select menu 18 and enter 50 mins on the timer.",
+   "After baking test with a skewer to see if the bread is cooked. If the bread does require extra time, select menu 18 again and enter a further 3-5 mins on the timer.",
+   "Remove the bread out of the bread pan using oven gloves and allow to cool."
+  ],
+  "problems": []
+ },
+ {
+  "page": 47,
+  "section": "[18 Bake only]",
+  "name": "Wholemeal Soda Bread",
+  "menu": "18",
+  "crust": null,
+  "time": "50min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Self Raising Wholemeal Flour",
+    "qty": [
+     "400 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Bicarbonate of Soda",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Medium Sized Eggs, beaten",
+    "qty": [
+     "2"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Buttermilk",
+    "qty": [
+     "320 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Place flour and bicarbonate of soda into a bowl and mix well. Then add salt.",
+   "Add the beaten eggs and buttermilk, mixing quickly to form a soft dough.",
+   "Remove the kneading blade from the bread pan and line the bottom and sides with baking parchment.",
+   "Place the mixture into the bread pan, being careful to ensure that the mixture is inside the baking parchment.",
+   "Select menu 18 and enter 50 mins on the timer.",
+   "After baking test with a skewer to see if the bread is cooked. If the bread does require extra time, select menu 18 again and enter a further 3-5 mins on the timer.",
+   "Remove the bread out of the bread pan using oven gloves and allow to cool."
+  ],
+  "problems": []
+ },
+ {
+  "page": 47,
+  "section": "[18 Bake only]",
+  "name": "Yeast and Dairy Free Spelt Loaf",
+  "menu": "18",
+  "crust": null,
+  "time": "50min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Spelt Flour",
+    "qty": [
+     "400 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Bicarbonate of Soda",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Medium Sized Eggs, beaten",
+    "qty": [
+     "2"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Soya milk",
+    "qty": [
+     "320 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Place flour and bicarbonate of soda into a bowl and mix well. Then add salt.",
+   "Add the beaten eggs and soya milk, mixing quickly to form a soft dough.",
+   "Remove the kneading blade from the bread pan and line the bottom and sides with baking parchment.",
+   "Place the mixture into the bread pan, being careful to ensure that the mixture is inside the baking parchment.",
+   "Select menu 18 and enter 50 mins on the timer.",
+   "After baking test with a skewer to see if the bread is cooked. If the bread does require extra time, select menu 18 again and enter a further 3-5 mins on the timer.",
+   "Remove the bread out of the bread pan using oven gloves and allow to cool."
+  ],
+  "problems": []
+ },
+ {
+  "page": 47,
+  "section": "[18 Bake only]",
+  "name": "Cornbread",
+  "menu": "18",
+  "crust": null,
+  "time": "55min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Plain Flour",
+    "qty": [
+     "150 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Fine Cornmeal or Polenta",
+    "qty": [
+     "150 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Baking Powder",
+    "qty": [
+     "1 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Salt",
+    "qty": [
+     "1 tsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Eggs, medium",
+    "qty": [
+     "2"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Carton Buttermilk",
+    "qty": [
+     "284 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Milk",
+    "qty": [
+     "100 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Butter, melted and cooled",
+    "qty": [
+     "50 g"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Combine flour, cornmeal, baking powder and salt into a bowl and mix well.",
+   "Beat the eggs with the buttermilk, milk and butter in another bowl.",
+   "Pour the egg mixture into the dry ingredients and stir to a smooth batter.",
+   "Remove the kneading blade from the bread pan and line the bottom and sides with baking parchment.",
+   "Place the mixture into the bread pan, being careful to ensure that the mixture is inside the baking parchment.",
+   "Select menu 18 and enter 55 mins on the timer.",
+   "After baking test with a skewer to see if the bread is cooked. If the bread does require extra time, select menu 18 again and enter a further 3-5 mins on the timer.",
+   "Remove the bread out of the bread pan using oven gloves and allow to cool."
+  ],
+  "problems": []
+ },
+ {
+  "page": 48,
+  "section_notes": [
+   "[32 Jam] Depending on the type of pectin, it may be better to increase or decrease the amount of it."
+  ]
+ },
+ {
+  "page": 48,
+  "section": "[32 Jam]",
+  "name": "Strawberry Jam",
+  "menu": "32",
+  "crust": null,
+  "time": "1hr 40min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Strawberries, finely chopped",
+    "qty": [
+     "600 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "400 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Powdered Pectin",
+    "qty": [
+     "13 g (4 tsp)"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Place half of the fruit into the bread pan, then add half of the sugar. Repeat with the remaining fruit and sugar.",
+   "Sprinkle the pectin onto the ingredients in the bread pan.",
+   "Select menu 32 and enter 1hr 40min on the timer."
+  ],
+  "problems": []
+ },
+ {
+  "page": 48,
+  "section": "[32 Jam]",
+  "name": "Blueberry Jam",
+  "menu": "32",
+  "crust": null,
+  "time": "1hr 50min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Blueberries",
+    "qty": [
+     "700 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "400 g"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Place half of the fruit into the bread pan, then add half of the sugar. Repeat with the remaining fruit and sugar.",
+   "Select menu 32 and enter 1hr 50min on the timer."
+  ],
+  "problems": []
+ },
+ {
+  "page": 48,
+  "section": "[32 Jam]",
+  "name": "Apple and Blackberry jam",
+  "menu": "32",
+  "crust": null,
+  "time": "1hr 40min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Apples, grated or finely chopped",
+    "qty": [
+     "300 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Blackberries",
+    "qty": [
+     "400 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "300 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Powdered Pectin",
+    "qty": [
+     "6 g (1 3/4 tsp)"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Place half of the fruit into the bread pan, then add half of the sugar. Repeat with the remaining fruit and sugar.",
+   "Sprinkle the pectin onto the ingredients in the bread pan.",
+   "Select menu 32 and enter 1hr 40min on the timer."
+  ],
+  "problems": []
+ },
+ {
+  "page": 48,
+  "section": "[32 Jam]",
+  "name": "Plum Jam",
+  "menu": "32",
+  "crust": null,
+  "time": "1hr 40min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Plums, finely chopped",
+    "qty": [
+     "700 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "350 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Powdered Pectin",
+    "qty": [
+     "6 g (1 3/4 tsp)"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Place half of the fruit into the bread pan, then add half of the sugar. Repeat with the remaining fruit and sugar.",
+   "Sprinkle the pectin onto the ingredients in the bread pan.",
+   "Select menu 32 and enter 1hr 40min on the timer."
+  ],
+  "problems": []
+ },
+ {
+  "page": 48,
+  "section": "[32 Jam]",
+  "name": "Frozen Berry Jam",
+  "menu": "32",
+  "crust": null,
+  "time": "1hr 40min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Frozen Mixed Berries",
+    "qty": [
+     "700 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "400 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Powdered Pectin",
+    "qty": [
+     "10 g (3 tsp)"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Place half of the fruit into the bread pan, then add half of the sugar. Repeat with the remaining fruit and sugar.",
+   "Sprinkle the pectin onto the ingredients in the bread pan.",
+   "Select menu 32 and enter 1hr 40min on the timer."
+  ],
+  "problems": []
+ },
+ {
+  "page": 48,
+  "section": "[32 Jam]",
+  "name": "Peach Melba",
+  "menu": "32",
+  "crust": null,
+  "time": "1hr 40min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Peaches, finely chopped",
+    "qty": [
+     "500 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Raspberries",
+    "qty": [
+     "200 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "300 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Powdered Pectin",
+    "qty": [
+     "8 g (2 1/4 tsp)"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Place half of the fruit into the bread pan, then add half of the sugar. Repeat with the remaining fruit and sugar.",
+   "Sprinkle the pectin onto the ingredients in the bread pan.",
+   "Select menu 32 and enter 1hr 40min on the timer."
+  ],
+  "problems": []
+ },
+ {
+  "page": 48,
+  "section": "[32 Jam]",
+  "name": "Redcurrant and Chilli Jam",
+  "menu": "32",
+  "crust": null,
+  "time": "1hr 40min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Redcurrants, roughly mashed",
+    "qty": [
+     "300 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Medium Red Chilli, finely chopped",
+    "qty": [
+     "1-2"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Root Ginger, finely grated",
+    "qty": [
+     "4 cm"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Oranges, juice and finely grated zest",
+    "qty": [
+     "2"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "150 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Powdered Pectin",
+    "qty": [
+     "3 g (1 tsp)"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Place all the ingredients expect sugar and pectin into the bread pan.",
+   "Add the sugar and sprinkle the pectin onto the ingredients in the bread pan.",
+   "Select menu 32 and enter 1hr 40min on the timer."
+  ],
+  "problems": []
+ },
+ {
+  "page": 48,
+  "section": "[32 Jam]",
+  "name": "Apricot Jam",
+  "menu": "32",
+  "crust": null,
+  "time": "1hr 30min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Apricots, finely chopped",
+    "qty": [
+     "500 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "250 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Powdered Pectin",
+    "qty": [
+     "6 g (1 3/4 tsp)"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Place half of the fruit into the bread pan, then add half of the sugar. Repeat with the remaining fruit and sugar.",
+   "Sprinkle the pectin onto the ingredients in the bread pan.",
+   "Select menu 32 and enter 1hr 30min on the timer."
+  ],
+  "problems": []
+ },
+ {
+  "page": 49,
+  "section": "[33 Compote]",
+  "name": "Spiced Apple Compote",
+  "menu": "33",
+  "crust": null,
+  "time": "1hr 20min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Apples, peeled, cored and diced",
+    "qty": [
+     "1000 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Cinnamon stick",
+    "qty": [
+     "1"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Cloves",
+    "qty": [
+     "2"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Lemon, zest only",
+    "qty": [
+     "1"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Lemon Juice",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "100 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "75 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Remove the kneading blade from the bread pan.",
+   "Place ingredients in the bread pan in the order listed above. Pour water over ingredients.",
+   "Select menu 33 and enter 1hr 20min on the timer.",
+   "Stir after cooking is completed."
+  ],
+  "problems": []
+ },
+ {
+  "page": 49,
+  "section": "[33 Compote]",
+  "name": "Red fruits Compote",
+  "menu": "33",
+  "crust": null,
+  "time": "1hr",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Plums, stone removed and cut in halves",
+    "qty": [
+     "300 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Cherries, stone removed",
+    "qty": [
+     "250 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Strawberries, stalk removed",
+    "qty": [
+     "250 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Golden Caster Sugar",
+    "qty": [
+     "75 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "75 mL"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Raspberries (added after cooking)",
+    "qty": [
+     "200 g"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Remove the kneading blade from the bread pan.",
+   "Place ingredients in the bread pan in the order listed above. Pour water over ingredients.",
+   "Select menu 33 and enter 1hr on the timer.",
+   "Stir after cooking is completed.",
+   "Add raspberries."
+  ],
+  "problems": []
+ },
+ {
+  "page": 49,
+  "section": "[33 Compote]",
+  "name": "Rhubarb and Ginger Compote",
+  "menu": "33",
+  "crust": null,
+  "time": "1hr 40min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Rhubarb, cut into 2 cm lengths",
+    "qty": [
+     "700 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Orange Juice",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Crystallised Ginger, finely chopped",
+    "qty": [
+     "20 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "100 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "100 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Remove the kneading blade from the bread pan.",
+   "Place ingredients in the bread pan in the order listed above. Pour water over ingredients.",
+   "Select menu 33 and enter 1hr 40min on the timer.",
+   "Stir after cooking is completed."
+  ],
+  "problems": []
+ },
+ {
+  "page": 49,
+  "section": "[33 Compote]",
+  "name": "Mixed Berry Compote",
+  "menu": "33",
+  "crust": null,
+  "time": "1hr",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Mixed Berries E.g. Strawberries, Raspberries, Blueberries",
+    "qty": [
+     "800 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "75 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Remove the kneading blade from the bread pan.",
+   "Place ingredients in the bread pan in the order listed above. Pour water over ingredients.",
+   "Select menu 33 and enter 1hr on the timer.",
+   "Stir after cooking is completed."
+  ],
+  "problems": []
+ },
+ {
+  "page": 49,
+  "section": "[33 Compote]",
+  "name": "Apple sauce",
+  "menu": "33",
+  "crust": null,
+  "time": "1hr 20min",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Bramley apples, peeled, cored and diced",
+    "qty": [
+     "1000 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "2 tbsp"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Remove the kneading blade from the bread pan.",
+   "Place the apple in the bread pan. Pour water over ingredients.",
+   "Select menu 33 and enter 1hr 20min on the timer.",
+   "Stir after cooking is completed."
+  ],
+  "problems": []
+ },
+ {
+  "page": 49,
+  "section": "[33 Compote]",
+  "name": "Peach in Vanilla Syrup",
+  "menu": "33",
+  "crust": null,
+  "time": "1hr",
+  "timer": false,
+  "sizes": [],
+  "ingredients": [
+   {
+    "name": "Peaches, stone removed and cut into 1/8",
+    "qty": [
+     "1000 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Sugar",
+    "qty": [
+     "100 g"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Vanilla Pod",
+    "qty": [
+     "1/2"
+    ],
+    "mark": null
+   },
+   {
+    "name": "Water",
+    "qty": [
+     "125 mL"
+    ],
+    "mark": null
+   }
+  ],
+  "notes": [
+   "Remove the kneading blade from the bread pan.",
+   "Place ingredients in the bread pan in the order listed above. Pour water over ingredients.",
+   "Select menu 33 and enter 1hr on the timer.",
+   "When cooking is complete, remove the peaches with a slotted spoon. Carefully pour the syrup over the fruit. Leave to cool."
+  ],
+  "problems": []
+ }
+]

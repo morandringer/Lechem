@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>המתכונים של אבא</title>
+<meta name="description" content="מתכונים למכונת הלחם Panasonic SD-2511: איזו תוכנית לבחור, מצרכים, כמויות ותוספות.">
+<meta name="theme-color" content="#FBF7F0">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="מתכוני לחם">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@700;900&family=Assistant:wght@400;600;700&display=swap">
+<style>
+/* VOICE: a patient helper standing next to dad at the bread maker
+   PICTURE: the manual's recipes, but one at a time, with the buttons to press up front
+   COLOUR and TYPE: flour-cream ground, dark crust ink, one baked-crust accent; Frank Ruhl Libre titles, Assistant body, big sizes */
+:root{--bg:#FBF7F0;--ink:#2A1D14;--soft:#5B4636;--muted:#6B5444;--line:#EADFCF;--chip:#E3D6C4;--accent:#9A4A1C;--panel:#F4EADC;--card:#fff;--dark:#2A1D14;--dark2:#3D2B1E;--cream:#FFF7EE;--tan:#E8C9A6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.5 Assistant,system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:640px;margin:0 auto;padding:20px 18px calc(48px + env(safe-area-inset-bottom))}
+h1,h2{font-family:'Frank Ruhl Libre',serif;margin:0;line-height:1.15}
+h1{font-size:36px;font-weight:900}
+h2{font-size:25px;font-weight:700}
+.kicker{font-size:15px;font-weight:600;color:var(--accent)}
+.lead{color:var(--soft);margin:4px 0 0}
+.stack{display:flex;flex-direction:column;gap:18px}
+label.search{display:flex;flex-direction:column;gap:6px;font-size:16px;font-weight:600;color:var(--soft)}
+input[type=search]{height:54px;border-radius:14px;border:2px solid var(--chip);background:#fff;padding:0 16px;font:inherit;font-size:19px;color:var(--ink);width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:46px;padding:0 16px;border-radius:999px;border:2px solid var(--chip);background:#fff;font-size:17px;font-weight:600;color:var(--soft)}
+.chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--cream)}
+.filters{background:var(--panel);border-radius:18px;padding:0 14px}
+.filters summary{min-height:54px;display:flex;align-items:center;justify-content:space-between;font-weight:700;font-size:18px;cursor:pointer;list-style:none}
+.filters summary::-webkit-details-marker{display:none}
+.filters summary::after{content:'+';font-size:26px;color:var(--accent)}
+.filters[open] summary::after{content:'−'}
+.fgroup{display:flex;flex-direction:column;gap:8px;padding-bottom:14px}
+.fgroup b{font-size:16px;color:var(--soft)}
+.fchip{min-height:44px;padding:0 14px;border-radius:12px;border:2px solid var(--chip);background:#fff;font-size:16px;font-weight:600}
+.fchip[aria-pressed=true]{background:var(--dark);border-color:var(--dark);color:var(--cream)}
+.count{font-size:16px;color:var(--soft);display:flex;justify-content:space-between;align-items:center;gap:8px}
+.linkbtn{background:none;border:0;color:var(--accent);font-weight:700;font-size:16px;min-height:44px;padding:0 4px;text-decoration:underline}
+.list{display:flex;flex-direction:column;gap:10px}
+.card{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px 14px}
+.badge{flex:none;width:60px;height:60px;border-radius:14px;background:var(--accent);color:var(--cream);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+.badge small{font-size:11px;font-weight:600}
+.badge span{font-family:'Frank Ruhl Libre',serif;font-size:27px;font-weight:900}
+.card .t{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+.card .t b{font-size:19px;line-height:1.3}
+.card .t span{font-size:15px;color:var(--muted)}
+.card svg{flex:none}
+.empty{background:var(--panel);border-radius:18px;padding:18px;text-align:center;color:var(--soft)}
+.back{align-self:flex-start;min-height:46px;display:inline-flex;align-items:center;gap:6px;font-size:18px;font-weight:700;color:var(--accent);background:none;border:0;padding:0}
+.seg{display:grid;gap:8px}
+.seg button{min-height:62px;border-radius:16px;border:2px solid var(--chip);background:#fff;padding:6px}
+.seg button b{display:block;font-size:19px}
+.seg button span{display:block;font-size:14px;opacity:.85}
+.seg button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--cream)}
+.machine{background:var(--dark);color:var(--cream);border-radius:22px;padding:18px;display:flex;flex-direction:column;gap:14px}
+.machine .h{font-size:16px;font-weight:600;color:var(--tan)}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tile{background:var(--dark2);border-radius:14px;padding:10px 12px}
+.tile small{display:block;font-size:14px;color:var(--tan)}
+.tile .big{font-family:'Frank Ruhl Libre',serif;font-size:32px;font-weight:900;line-height:1.1}
+.tile .mid{font-size:19px;font-weight:700;line-height:1.3}
+.tile .sm{font-size:15px}
+.press{margin:0;padding:0 20px 0 0;display:flex;flex-direction:column;gap:6px;font-size:17px;color:#F3E3D0}
+.press kbd{font:700 16px Assistant,sans-serif;background:var(--cream);color:var(--ink);border-radius:6px;padding:0 6px;direction:ltr;display:inline-block}
+.box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:4px 16px}
+.box .gh{font-size:15px;font-weight:700;color:var(--accent);padding:12px 0 2px}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:11px 0;border-top:1px solid #F1E8DB}
+.box .row:first-child,.box .gh+.row{border-top:0}
+.row .n{font-size:18px}
+.row .n em{display:block;font-style:normal;font-size:14px;font-weight:700;color:var(--accent)}
+.row .q{font-size:19px;font-weight:700;white-space:nowrap;direction:rtl}
+.mult{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.mult b{font-size:17px;color:var(--soft)}
+.hint{font-size:15px;color:var(--muted);margin:0}
+.steps{margin:0;padding:0;list-style:none;counter-reset:s;display:flex;flex-direction:column;gap:10px}
+.steps li{counter-increment:s;display:flex;gap:12px;font-size:18px}
+.steps li::before{content:counter(s);flex:none;width:32px;height:32px;border-radius:50%;background:var(--panel);color:var(--accent);font-weight:700;display:flex;align-items:center;justify-content:center}
+.tips{margin:0;padding:0 20px 0 0;display:flex;flex-direction:column;gap:8px;font-size:17px;color:var(--soft)}
+.extra{background:var(--panel);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.extra p{margin:0}
+.src{font-size:14px;color:var(--muted)}
+</style>
+</head>
+<body>
+<main class="wrap" id="app" aria-live="polite"></main>
+<script src="recipes.js"></script>
+<script>
+'use strict';
+const $ = (s, el = document) => el.querySelector(s);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+const CATS = [['all', 'הכל'], ['bread', 'לחמים'], ['gf', 'ללא גלוטן'], ['dough', 'בצקים'], ['cake', 'עוגות'], ['jam', 'ריבות'], ['compote', 'קומפוטים']];
+const CAT_HE = Object.fromEntries(CATS);
+const FLOURS = [['white', 'לבן'], ['wholemeal', 'מלא'], ['brown', 'חום'], ['granary', 'גרנרי'], ['rye', 'שיפון'], ['spelt', 'כוסמין'], ['gf', 'ללא גלוטן'], ['corn', 'תירס']];
+const EXTRAS = [['fruit', 'פירות יבשים'], ['nuts', 'אגוזים'], ['seeds', 'זרעים'], ['cheese', 'גבינה'], ['olives', 'זיתים'], ['chocolate', 'שוקולד'], ['meat', 'בייקון / נקניק'], ['herbs', 'עשבי תיבול']];
+const SIZE_HE = { M: 'בינוני', L: 'גדול', XL: 'ענק' };
+const SIZE_LABEL = { 'Gluten Free Mix': 'תערובת ללא גלוטן', 'Fibre Mix': 'תערובת סיבים', 'Bread Mix': 'תערובת לחם', 'Fibre Bread Mix': 'תערובת לחם סיבים', 'Brown Bread Flour': 'קמח לחם חום', 'White Bread Flour': 'קמח לחם לבן' };
+const RAISIN_MENUS = ['3', '4', '7', '16', '20', '21', '23', '31'];
+const RAISIN_VERSION = { 1: 3, 5: 7, 15: 16, 19: 20, 22: 23, 30: 31 };
+
+// ---- quantities: "1 1/4 tsp" -> ⅟ fractions + Hebrew units, scaled by whole batches ----
+const FR = { 2: { 1: '½' }, 3: { 1: '⅓', 2: '⅔' }, 4: { 1: '¼', 3: '¾' }, 5: { 1: '⅕', 2: '⅖' }, 8: { 1: '⅛', 3: '⅜', 5: '⅝', 7: '⅞' } };
+const UNITS = { tsp: ['כפית', 'כפיות'], tbsp: ['כף', 'כפות'], tbsps: ['כף', 'כפות'], g: ['גרם', 'גרם'], kg: ['ק״ג', 'ק״ג'], mL: ['מ״ל', 'מ״ל'], ml: ['מ״ל', 'מ״ל'], cm: ['ס״מ', 'ס״מ'] };
+const gcd = (a, b) => (b ? gcd(b, a % b) : a);
+function fmtNum(num, den) {
+  const g = gcd(num, den); num /= g; den /= g;
+  const whole = Math.floor(num / den), rest = num % den;
+  if (!rest) return String(whole);
+  const f = FR[den] && FR[den][rest];
+  if (!f) return String(Math.round((num / den) * 100) / 100);
+  return (whole ? whole : '') + f;
+}
+// leading number: "1 1/4", "3/4", "0.5", "2" -> {num, den, len}
+function lead(s) {
+  let m;
+  if ((m = s.match(/^(\d+)\s+(\d+)\/(\d+)/))) return { num: +m[1] * +m[3] + +m[2], den: +m[3], len: m[0].length };
+  if ((m = s.match(/^(\d+)\/(\d+)/))) return { num: +m[1], den: +m[2], len: m[0].length };
+  if ((m = s.match(/^\d+\.\d+/))) return { num: Math.round(parseFloat(m[0]) * 100), den: 100, len: m[0].length, dec: true };
+  if ((m = s.match(/^\d+/))) return { num: +m[0], den: 1, len: m[0].length };
+  return null;
+}
+function qty(q, k) {
+  if (q == null || q === '') return '—';
+  q = String(q).trim();
+  if (HE_QTY[q]) return k === 1 ? HE_QTY[q] : HE_QTY[q] + ' ×' + k;
+  if (/\bcm\b/.test(q)) k = 1; // a cutting size, not an amount
+  const a = lead(q);
+  if (!a) return q;
+  let n = a.dec ? String(Math.round(a.num * k) / 100) : fmtNum(a.num * k, a.den), big = a.num * k > a.den, rest = q.slice(a.len).trim();
+  const r = rest.match(/^[-–]\s*/) && lead(rest.replace(/^[-–]\s*/, ''));
+  if (r) { // range "2-3 tbsp"
+    rest = rest.replace(/^[-–]\s*/, '');
+    n = n + '–' + fmtNum(r.num * k, r.den); big = true; rest = rest.slice(r.len).trim();
+  }
+  const paren = (s) => s.replace(/\(([^)]*)\)/g, (x, inner) => '(' + (lead(inner) ? qty(inner, k) : inner) + ')');
+  const u = rest.match(/^(tsp|tbsps|tbsp|g|kg|mL|ml|cm)\b\s*(.*)$/);
+  if (u) return n + ' ' + UNITS[u[1]][big ? 1 : 0] + (u[2] ? ' ' + paren(u[2]) : '');
+  return rest ? n + ' ' + paren(rest) : n;
+}
+// worded quantities come translated in the data
+const HE_QTY = (typeof QTY_HE !== 'undefined') ? QTY_HE : {};
+
+const state = { cat: 'all', gluten: 'all', flours: [], extras: [], q: '' };
+const sel = {}; // per recipe: {size, k}
+
+function matches(r) {
+  if (state.cat !== 'all' && r.cat !== state.cat) return false;
+  if (state.gluten === 'gf' && !r.gf) return false;
+  if (state.gluten === 'gluten' && r.gf) return false;
+  if (state.flours.length && !state.flours.some((f) => r.flours.includes(f))) return false;
+  if (state.extras.length && !state.extras.some((e) => r.extras.includes(e))) return false;
+  if (state.q) {
+    const hay = (r.name + ' ' + r.en + ' ' + r.ing.map((i) => i.n + ' ' + i.en).join(' ') + ' תפריט ' + r.menu).toLowerCase();
+    if (!state.q.toLowerCase().split(/\s+/).every((w) => hay.includes(w))) return false;
+  }
+  return true;
+}
+const menuName = (n) => (MENUS[n] ? MENUS[n].he : '');
+// "4hr-4hr 5min" -> "4 שעות – 4 שעות ו־5 דק׳"; first=true -> "כ־4 שעות"
+function dur(s) {
+  const h = +(s.match(/(\d+)\s*(?:hr|hour)/i) || [, 0])[1], m = +(s.match(/(\d+)\s*min/i) || [, 0])[1];
+  if (!h && !m) return s.trim();
+  const hp = h === 1 ? 'שעה' : h === 2 ? 'שעתיים' : h ? h + ' שעות' : '';
+  return hp && m ? hp + ' ו־' + m + ' דק׳' : hp || m + ' דק׳';
+}
+const timeHe = (s, first) => {
+  if (!s) return '';
+  if (/stage|\+/i.test(s)) return s.split(/;|\+/).map((p) => dur(p.replace(/stage \d:?/i, ''))).join(' + ');
+  const parts = String(s).split(/\s*[-–]\s*/);
+  return first ? 'כ־' + dur(parts[0]) : parts.map(dur).join(' עד ');
+};
+
+function home() {
+  document.title = 'המתכונים של אבא';
+  const list = RECIPES.filter(matches);
+  const active = state.gluten !== 'all' || state.flours.length || state.extras.length;
+  $('#app').innerHTML = `
+  <div class="stack">
+    <header>
+      <div class="kicker">Panasonic SD-2511</div>
+      <h1>המתכונים של אבא</h1>
+      <p class="lead">בוחרים מתכון ומקבלים בדיוק מה לשים ואיזו תוכנית ללחוץ.</p>
+    </header>
+    <label class="search">חיפוש מתכון
+      <input type="search" id="q" value="${esc(state.q)}" placeholder="למשל: לחם מלא, צימוקים, ריבה" autocomplete="off">
+    </label>
+    <div class="chips" role="group" aria-label="סוג מתכון">
+      ${CATS.map(([k, l]) => `<button class="chip" data-cat="${k}" aria-pressed="${state.cat === k}">${l}</button>`).join('')}
+    </div>
+    <details class="filters" ${active ? 'open' : ''}>
+      <summary>סינון: גלוטן, קמח, תוספות</summary>
+      <div class="fgroup"><b>גלוטן</b><div class="chips">
+        ${[['all', 'הכל'], ['gf', 'ללא גלוטן'], ['gluten', 'עם גלוטן']].map(([k, l]) => `<button class="fchip" data-gluten="${k}" aria-pressed="${state.gluten === k}">${l}</button>`).join('')}
+      </div></div>
+      <div class="fgroup"><b>סוג קמח</b><div class="chips">
+        ${FLOURS.map(([k, l]) => `<button class="fchip" data-flour="${k}" aria-pressed="${state.flours.includes(k)}">${l}</button>`).join('')}
+      </div></div>
+      <div class="fgroup"><b>תוספות</b><div class="chips">
+        ${EXTRAS.map(([k, l]) => `<button class="fchip" data-extra="${k}" aria-pressed="${state.extras.includes(k)}">${l}</button>`).join('')}
+      </div></div>
+    </details>
+    <div class="count"><span>${list.length === 1 ? "מתכון אחד" : list.length + " מתכונים"}</span>${active || state.q || state.cat !== 'all' ? '<button class="linkbtn" id="clear">ניקוי הסינון</button>' : ''}</div>
+    <div class="list">
+      ${list.length ? list.map((r) => `
+        <a class="card" href="#/r/${r.id}">
+          <div class="badge" aria-hidden="true"><small>תפריט</small><span>${esc(r.menu || '—')}</span></div>
+          <div class="t"><b>${esc(r.name)}</b><span>${esc(CAT_HE[r.cat])} · ${esc(menuName(r.menu))}${r.time ? ' · ' + esc(timeHe(r.time, true)) : ''}</span></div>
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#9A4A1C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
+        </a>`).join('') : '<div class="empty">לא נמצא מתכון. נסו לנקות את הסינון.</div>'}
+    </div>
+    <p class="src">המתכונים והכמויות מתוך חוברת ההוראות של Panasonic SD-2511.</p>
+  </div>`;
+  const q = $('#q');
+  q.addEventListener('input', () => { state.q = q.value.trim(); const pos = q.selectionStart; home(); const n = $('#q'); n.focus(); n.setSelectionRange(pos, pos); });
+}
+
+function recipe(r) {
+  document.title = r.name + ' · המתכונים של אבא';
+  const s = (sel[r.id] ||= { size: r.sizes.length > 1 ? Math.min(1, r.sizes.length - 1) : 0, k: 1 });
+  const m = MENUS[r.menu] || {};
+  const sizes = r.sizes;
+  const code = sizes[s.size];
+  const isSize = m.size && SIZE_HE[code];
+  const crust = r.crust ? r.crust : m.crust === true ? 'לבחירה' : m.crust === 'LightMedium' ? 'Light או Medium' : m.crust === 'MediumDark' ? 'Medium או Dark' : null;
+  const usesTimerPad = ['17', '18', '32', '33'].includes(r.menu);
+  const groups = [];
+  for (const i of r.ing) { let g = groups.find((x) => x.g === i.g); if (!g) groups.push((g = { g: i.g, items: [] })); g.items.push(i); }
+  const markHe = (mk) => mk === '*' ? (RAISIN_MENUS.includes(r.menu) ? 'במתקן הצימוקים והאגוזים' : 'מוסיפים לתבנית') : mk === 'beep' || mk === 'star' ? 'מוסיפים לתבנית כשהמכונה מצפצפת' : mk === 'later' ? 'מוסיפים כשהמכונה מצפצפת' : '';
+  const press = [`<li><kbd>Menu</kbd> עד שמופיע <b>${esc(r.menu)}</b>${r.menu2 ? ` (ובשלב 2: <b>${esc(r.menu2)}</b>)` : ''}</li>`];
+  if (isSize) press.push(`<li><kbd>Size</kbd> עד <b dir="ltr">${esc(code)}</b></li>`);
+  if (r.crust) press.push(`<li><kbd>Crust</kbd> עד <b>${esc(r.crust)}</b></li>`);
+  else if (m.crust) press.push(`<li><kbd>Crust</kbd> לפי הטעם (${esc(crust)})</li>`);
+  if (usesTimerPad) press.push(`<li><kbd>Timer</kbd> לזמן שבמתכון</li>`);
+  press.push(`<li><kbd>Start</kbd> — וזהו. בסוף, כשמצפצף 8 פעמים: <kbd>Stop</kbd></li>`);
+
+  const extraBox = (() => {
+    const out = [];
+    if (RAISIN_MENUS.includes(r.menu)) {
+      out.push('<p><b>יש מתקן צימוקים ואגוזים בתוכנית הזו.</b> שמים את התוספת במתקן לפני Start, והמכונה מוסיפה אותה בזמן הנכון. לא ממלאים יותר מדי.</p>');
+      if (r.menu === '4' || r.menu === '21') out.push('<p>בתוכנית Rustic Artisan: עד 100 גרם תוספות בגודל M, עד 125 גרם ב-L, עד 150 גרם ב-XL. דברים לחים ודביקים (גבינה, שוקולד, בצל קצוץ) מכניסים לתבנית כשהמכונה מצפצפת.</p>');
+    } else if (RAISIN_VERSION[r.menu]) {
+      out.push(`<p>רוצים להוסיף צימוקים, אגוזים או זרעים? בוחרים תפריט <b>${RAISIN_VERSION[r.menu]}</b> (${esc(menuName(RAISIN_VERSION[r.menu]))}) במקום ${esc(r.menu)}, ושמים את התוספת במתקן הצימוקים והאגוזים.</p>`);
+    } else if (r.menu === '13' || r.menu === '29') {
+      out.push('<p>אפשר להוסיף צימוקים ותוספות יחד עם החמאה בצפצוף — עד 150 גרם.</p>');
+    } else if (r.menu === '17') {
+      out.push('<p>אפשר להוסיף אגוזים, צימוקים, שבבי שוקולד וכדומה ישר לתבנית עם שאר המצרכים — עד 150 גרם.</p>');
+    } else if (['8', '11', '14'].includes(r.menu)) {
+      out.push('<p>בתוכנית הזו מתקן הצימוקים לא פועל: תוספות מכניסים ישר לתבנית בהתחלה.</p>');
+    }
+    if (r.cat === 'bread' || r.cat === 'dough') {
+      out.push(`<ul class="tips">
+        <li>פירות יבשים: חותכים לקוביות של כ-5 מ״מ. פירות מצופים בסוכר נדבקים למתקן.</li>
+        <li>אגוזים: קוצצים דק, ולא מגזימים בכמות — הם מחלישים את התפיחה.</li>
+        <li>עשבי תיבול יבשים: עד 1–2 כפות. תבלינים: כמות קטנה, 1–2 כפיות.</li>
+        <li>סובין או נבט חיטה: עד 50 גרם.</li>
+        <li>בייקון וסלמי: קוביות של 1 ס״מ. גבינה: קוביות של 1 ס״מ, ושוקולד קצוץ דק — אלה הולכים לתבנית, לא למתקן.</li>
+        <li>ביצים או חלב במקום חלק מהמים: מורידים מהמים כמות שווה. חלב לא משתמשים עם הטיימר.</li>
+      </ul>`);
+    }
+    return out.join('');
+  })();
+
+  const inPan = (r.cat === 'bread' || r.cat === 'dough') && r.ing.some((i) => /yeast/i.test(i.en));
+  $('#app').innerHTML = `
+  <div class="stack">
+    <button class="back" id="back"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>כל המתכונים</button>
+    <header>
+      <div class="kicker">${esc(CAT_HE[r.cat])}${r.section && r.section.length < 45 ? ' · ' + esc(r.section) : ''}</div>
+      <h1>${esc(r.name)}</h1>
+      <p class="lead" dir="ltr" style="text-align:right">${esc(r.en)}</p>
+    </header>
+
+    ${sizes.length > 1 ? `
+    <div class="stack" style="gap:8px">
+      <b style="font-size:17px;color:var(--soft)">${isSize ? 'גודל הכיכר' : 'סוג'}</b>
+      <div class="seg" style="grid-template-columns:repeat(${sizes.length},minmax(0,1fr))" role="group" aria-label="גודל">
+        ${sizes.map((z, i) => `<button data-size="${i}" aria-pressed="${s.size === i}"><b>${esc(SIZE_HE[z] || SIZE_LABEL[z] || z)}</b>${SIZE_HE[z] ? `<span dir="ltr">${esc(z)}</span>` : ''}</button>`).join('')}
+      </div>
+    </div>` : ''}
+
+    <section class="machine" aria-label="מה ללחוץ במכונה">
+      <div class="h">מה ללחוץ במכונה</div>
+      <div class="tiles">
+        <div class="tile"><small>תפריט</small><div class="big">${esc(r.menu || '—')}</div><div class="sm">${esc(menuName(r.menu))}</div></div>
+        <div class="tile"><small>גודל</small><div class="${isSize ? 'big' : 'mid'}" ${isSize ? 'dir="ltr" style="text-align:right"' : ''}>${isSize ? esc(code) : (sizes.length === 1 && SIZE_HE[sizes[0]] && m.size ? esc(sizes[0]) : 'אין בחירה')}</div>${isSize ? `<div class="sm">${SIZE_HE[code]}</div>` : ''}</div>
+        <div class="tile"><small>קרום</small><div class="mid">${crust ? esc(crust) : 'אין בחירה'}</div></div>
+        <div class="tile"><small>זמן</small><div class="mid">${r.time ? esc(timeHe(r.time)) : esc(m.total || '—')}</div></div>
+      </div>
+      <ol class="press">${press.join('')}</ol>
+      <div class="sm" style="color:var(--tan)">${r.timer === true ? 'אפשר להשתמש בטיימר (Timer) כדי שהלחם יהיה מוכן בשעה מסוימת.' : r.timer === false && !usesTimerPad ? 'בתוכנית הזו אין טיימר דחייה.' : ''}</div>
+    </section>
+
+    <section class="stack" style="gap:10px" aria-label="מצרכים">
+      <h2>מצרכים</h2>
+      <div class="mult">
+        <b>כמה פעמים להכין:</b>
+        <div class="chips" role="group" aria-label="מכפיל כמויות">
+          ${[1, 2, 3, 4].map((k) => `<button class="fchip" data-k="${k}" aria-pressed="${s.k === k}">×${k}</button>`).join('')}
+        </div>
+      </div>
+      ${s.k > 1 ? `<p class="hint">הכמויות מוכפלות ב-${s.k} — לקניות ולהכנה של ${s.k} סבבים. המכונה מכינה סבב אחד בכל פעם, לא שמים יותר בתבנית.</p>` : ''}
+      ${inPan ? '<p class="hint">סדר ההכנסה לתבנית: שמרים בתחתית, מעליהם כל היבשים (קמח, סוכר, מלח…), ובסוף המים והנוזלים. את הקמח שוקלים במשקל.</p>' : ''}
+      <div class="box">
+        ${groups.map((g) => `${g.g ? `<div class="gh">${esc(g.g)}</div>` : ''}${g.items.map((i) => `
+          <div class="row"><span class="n">${esc(i.n)}${markHe(i.m) ? `<em>${markHe(i.m)}</em>` : ''}</span><span class="q">${esc(qty(i.q[Math.min(s.size, i.q.length - 1)], s.k))}</span></div>`).join('')}`).join('')}
+      </div>
+    </section>
+
+    ${r.notes.length ? `<section class="stack" style="gap:10px"><h2>${r.cat === 'bread' || r.cat === 'gf' ? 'הערות' : 'אופן ההכנה'}</h2><ol class="steps">${r.notes.map((n) => `<li><span>${esc(n)}</span></li>`).join('')}</ol></section>` : ''}
+
+    ${extraBox ? `<section class="extra"><h2>אפשר להוסיף</h2>${extraBox}</section>` : ''}
+
+    ${r.pageNotes.length ? `<section class="stack" style="gap:10px"><h2>שימו לב</h2><ul class="tips">${r.pageNotes.map((n) => `<li>${esc(n)}</li>`).join('')}</ul></section>` : ''}
+
+    <p class="src">מתוך חוברת ההוראות, עמוד ${r.page}.</p>
+  </div>`;
+  $('#back').onclick = () => (history.length > 1 ? history.back() : (location.hash = ''));
+}
+
+function render() {
+  const m = location.hash.match(/^#\/r\/(\d+)/);
+  const r = m && RECIPES.find((x) => x.id === m[1]);
+  if (r) { recipe(r); window.scrollTo(0, 0); } else home();
+}
+
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  const d = b.dataset;
+  const toggle = (arr, v) => (arr.includes(v) ? arr.filter((x) => x !== v) : [...arr, v]);
+  if (d.cat) state.cat = d.cat;
+  else if (d.gluten) state.gluten = d.gluten;
+  else if (d.flour) state.flours = toggle(state.flours, d.flour);
+  else if (d.extra) state.extras = toggle(state.extras, d.extra);
+  else if (b.id === 'clear') Object.assign(state, { cat: 'all', gluten: 'all', flours: [], extras: [], q: '' });
+  else if (d.size || d.k) {
+    const id = location.hash.match(/^#\/r\/(\d+)/)[1];
+    if (d.size) sel[id].size = +d.size; else sel[id].k = +d.k;
+    const y = window.scrollY; recipe(RECIPES.find((x) => x.id === id)); window.scrollTo(0, y);
+    return;
+  } else return;
+  const y = window.scrollY; home(); window.scrollTo(0, y);
+});
+addEventListener('hashchange', render);
+render();
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+</script>
+</body>
+</html>
