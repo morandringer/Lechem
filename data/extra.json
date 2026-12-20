@@ -80,7 +80,7 @@
   "menu2": null,
   "crust": null,
   "time": "2hr 20min",
-  "timer": null,
+  "timer": false,
   "sizes": [],
   "source": {
    "name": "King Arthur Baking",
@@ -201,7 +201,7 @@
   "menu2": null,
   "crust": null,
   "time": "2hr 20min",
-  "timer": null,
+  "timer": false,
   "sizes": [],
   "source": {
    "name": "King Arthur Baking",
@@ -287,7 +287,7 @@
   "pageNotes": [],
   "name": "בייגלס",
   "en": "Bagels",
-  "timer": null,
+  "timer": false,
   "source": {
    "name": "King Arthur Baking",
    "url": "https://www.kingarthurbaking.com/recipes/bagels-recipe"
@@ -389,7 +389,7 @@
   "pageNotes": [],
   "name": "לחמניות רכות",
   "en": "Soft White Dinner Rolls",
-  "timer": null,
+  "timer": false,
   "source": {
    "name": "King Arthur Baking",
    "url": "https://www.kingarthurbaking.com/recipes/soft-white-dinner-rolls-recipe"
@@ -490,7 +490,7 @@
   "pageNotes": [],
   "name": "שבלולי קינמון",
   "en": "Cinnamon Rolls",
-  "timer": null,
+  "timer": false,
   "source": {
    "name": "King Arthur Baking",
    "url": "https://www.kingarthurbaking.com/recipes/cinnamon-rolls-recipe"
@@ -654,7 +654,7 @@
   "pageNotes": [],
   "name": "בבקה שוקולד – עוגת שמרים (כיכר אחת)",
   "en": "Chocolate Babka",
-  "timer": null,
+  "timer": false,
   "source": {
    "name": "King Arthur Baking",
    "url": "https://www.kingarthurbaking.com/recipes/chocolate-babka-recipe"
