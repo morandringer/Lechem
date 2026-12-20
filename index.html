@@ -164,16 +164,25 @@ try { FAV = JSON.parse(localStorage.getItem('fav') || '[]'); } catch {}
 const saveFav = () => { try { localStorage.setItem('fav', JSON.stringify(FAV)); } catch {} };
 const heart = (on, size = 24) => `<svg aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" fill="${on ? '#9A4A1C' : 'none'}" stroke="#9A4A1C" stroke-width="2.2" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg>`;
 
+// Search: fold final letters, drop geresh and niqqud, and try singular/plural and construct forms (חלות→חלה, ריבה→ריבת, אגוזים→אגוז).
+const FINAL = { 'ם': 'מ', 'ן': 'נ', 'ץ': 'צ', 'ף': 'פ', 'ך': 'כ' };
+const fold = (s) => String(s).toLowerCase().replace(/[םןץףך]/g, (c) => FINAL[c]).replace(/[׳'"״\u0591-\u05C7]/g, '');
+const forms = (w) => [w, w.replace(/ות$/, 'ה'), w.replace(/(ים|ות)$/, ''), w.replace(/ה$/, 'ת'), w.replace(/ה$/, 'ות'), w.replace(/ת$/, 'ה')]
+  .map(fold).filter((v, i, a) => (i === 0 || v.length >= 3) && a.indexOf(v) === i);
+const qWords = () => state.q.trim().split(/\s+/).filter(Boolean).map(forms);
+const HAY = {};
+const hayOf = (r) => (HAY[r.id] ||= fold([r.name, r.en, CAT_HE[r.cat], menuName(r.menu), 'תפריט ' + (r.menu || ''), r.gf ? 'ללא גלוטן' : '',
+  ...r.flours.map((f) => 'קמח ' + (FLOURS.find((x) => x[0] === f) || [, ''])[1]), ...r.extras.map((e) => (EXTRAS.find((x) => x[0] === e) || [, ''])[1]),
+  ...r.ing.map((i) => i.n + ' ' + i.en)].join(' ')));
+const nameHit = (r) => qWords().every((vs) => vs.some((v) => fold(r.name + ' ' + r.en).includes(v)));
+
 function matches(r) {
   if (state.cat !== 'all' && r.cat !== state.cat) return false;
   if (state.gluten === 'gf' && !r.gf) return false;
   if (state.gluten === 'gluten' && r.gf) return false;
   if (state.flours.length && !state.flours.some((f) => r.flours.includes(f))) return false;
   if (state.extras.length && !state.extras.some((e) => r.extras.includes(e))) return false;
-  if (state.q) {
-    const hay = (r.name + ' ' + r.en + ' ' + r.ing.map((i) => i.n + ' ' + i.en).join(' ') + ' תפריט ' + (r.menu || '')).toLowerCase();
-    if (!state.q.toLowerCase().split(/\s+/).every((w) => hay.includes(w))) return false;
-  }
+  if (state.q && !qWords().every((vs) => vs.some((v) => hayOf(r).includes(v)))) return false;
   return true;
 }
 const menuName = (n) => (MENUS[n] ? MENUS[n].he : '');
@@ -193,7 +202,7 @@ const timeHe = (s, first) => {
 
 function home() {
   document.title = 'המתכונים של אבא';
-  const list = RECIPES.filter(matches).sort((a, b) => FAV.includes(b.id) - FAV.includes(a.id));
+  const list = RECIPES.filter(matches).sort((a, b) => FAV.includes(b.id) - FAV.includes(a.id) || (state.q ? nameHit(b) - nameHit(a) : 0));
   const active = state.gluten !== 'all' || state.flours.length || state.extras.length;
   $('#app').innerHTML = `
   <div class="stack">
