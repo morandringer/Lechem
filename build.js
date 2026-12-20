@@ -97,6 +97,7 @@ if (c1 && c2) {
   recipes = recipes.filter((r) => r !== c2);
 }
 
+recipes.forEach((r) => (r.source = null));
 recipes.push(...extra.map((r) => ({ ...r, ...tags({ ingredients: r.ing.map((i) => ({ name: i.en })) }, r.cat) })));
 recipes.forEach((r, i) => (r.id = String(i + 1)));
 

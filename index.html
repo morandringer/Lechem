@@ -225,11 +225,11 @@ function home() {
       ${list.length ? list.map((r) => `
         <a class="card" href="#/r/${r.id}">
           <div class="badge" aria-hidden="true"><small>תפריט</small><span>${esc(r.menu || '—')}</span></div>
-          <div class="t"><b>${esc(r.name)}</b><span>${esc(CAT_HE[r.cat])} · ${esc(menuName(r.menu))}${r.time ? ' · ' + esc(timeHe(r.time, true)) : ''}</span></div>
+          <div class="t"><b>${esc(r.name)}</b><span>${esc(CAT_HE[r.cat])} · ${esc(menuName(r.menu))}${r.time ? ' · ' + esc(timeHe(r.time, true)) : ''}${r.source ? ' · מאתר ' + esc(r.source.name) : ''}</span></div>
           ${FAV.includes(r.id) ? heart(true, 22) : ''}<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#9A4A1C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
         </a>`).join('') : '<div class="empty">לא נמצא מתכון. נסו לנקות את הסינון.</div>'}
     </div>
-    <p class="src">המתכונים והכמויות מתוך חוברת ההוראות של Panasonic SD-2511.</p>
+    <p class="src">רוב המתכונים מתוך חוברת ההוראות של Panasonic SD-2511. מתכון מאתר אחר מסומן בשם האתר.</p>
   </div>`;
   const q = $('#q');
   q.addEventListener('compositionend', () => q.dispatchEvent(new Event('input')));
@@ -290,7 +290,7 @@ function recipe(r) {
   <div class="stack">
     <button class="back" id="back"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>כל המתכונים</button>
     <header>
-      <div class="kicker">${esc(CAT_HE[r.cat])}</div>
+      <div class="kicker">${esc(CAT_HE[r.cat])} · ${r.source ? "מאתר " + esc(r.source.name) : "מהחוברת, עמוד " + r.page}</div>
       <div class="titlerow"><h1>${esc(r.name)}</h1><button class="fav" data-fav="${r.id}" aria-pressed="${FAV.includes(r.id)}" aria-label="אהבתי">${heart(FAV.includes(r.id))}</button></div>
       <p class="lead" dir="ltr" style="text-align:right">${esc(r.en)}</p>
     </header>
@@ -331,7 +331,7 @@ function recipe(r) {
 
     ${r.pageNotes.length ? `<section class="stack" style="gap:10px"><h2>שימו לב</h2><ul class="tips">${r.pageNotes.map((n) => `<li>${esc(n)}</li>`).join('')}</ul></section>` : ''}
 
-    <p class="src">מתוך חוברת ההוראות, עמוד ${r.page}.</p>
+    <p class="src">${r.source ? `המתכון לא מהחוברת. מקור: <a href="${esc(r.source.url)}" target="_blank" rel="noopener" style="text-decoration:underline">${esc(r.source.name)}</a>. התוכנית במכונה הותאמה ל-SD-2511.` : `מתוך חוברת ההוראות, עמוד ${r.page}.`}</p>
   </div>`;
   $('#back').onclick = () => (location.hash = '');
 }
