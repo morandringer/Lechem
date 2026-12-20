@@ -63,7 +63,8 @@ const ing = (i) => {
 
 let recipes = src.filter((r) => r.name).map((r) => {
   const cat = category(r.page);
-  const menu = r.menu ? String(r.menu).split(/,\s*/)[0] : null;
+  // Tear & Share variants print no menu: they use the base Tear & Share dough (menu 19).
+  const menu = r.menu ? String(r.menu).split(/,\s*/)[0] : /Tear & Share/.test(r.name) ? '19' : null;
   const ings = r.ingredients.map(ing);
   // Brioche / panettone butter marked * is added at the beep, not via the dispenser (manual p.15, p.22).
   if (menu === '13' || menu === '29') for (const i of ings) if (/additional butter/i.test(i.en) && i.m === '*') i.m = 'later';

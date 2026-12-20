@@ -163,7 +163,7 @@ function matches(r) {
   if (state.flours.length && !state.flours.some((f) => r.flours.includes(f))) return false;
   if (state.extras.length && !state.extras.some((e) => r.extras.includes(e))) return false;
   if (state.q) {
-    const hay = (r.name + ' ' + r.en + ' ' + r.ing.map((i) => i.n + ' ' + i.en).join(' ') + ' תפריט ' + r.menu).toLowerCase();
+    const hay = (r.name + ' ' + r.en + ' ' + r.ing.map((i) => i.n + ' ' + i.en).join(' ') + ' תפריט ' + (r.menu || '')).toLowerCase();
     if (!state.q.toLowerCase().split(/\s+/).every((w) => hay.includes(w))) return false;
   }
   return true;
@@ -224,7 +224,8 @@ function home() {
     <p class="src">המתכונים והכמויות מתוך חוברת ההוראות של Panasonic SD-2511.</p>
   </div>`;
   const q = $('#q');
-  q.addEventListener('input', () => { state.q = q.value.trim(); const pos = q.selectionStart; home(); const n = $('#q'); n.focus(); n.setSelectionRange(pos, pos); });
+  q.addEventListener('compositionend', () => q.dispatchEvent(new Event('input')));
+  q.addEventListener('input', (e) => { if (e.isComposing) return; state.q = q.value.trim(); const pos = q.selectionStart; home(); const n = $('#q'); n.focus(); n.setSelectionRange(pos, pos); });
 }
 
 function recipe(r) {
@@ -238,7 +239,7 @@ function recipe(r) {
   const usesTimerPad = ['17', '18', '32', '33'].includes(r.menu);
   const groups = [];
   for (const i of r.ing) { let g = groups.find((x) => x.g === i.g); if (!g) groups.push((g = { g: i.g, items: [] })); g.items.push(i); }
-  const markHe = (mk) => mk === '*' ? (RAISIN_MENUS.includes(r.menu) ? 'במתקן הצימוקים והאגוזים' : 'מוסיפים לתבנית') : mk === 'beep' || mk === 'star' ? 'מוסיפים לתבנית כשהמכונה מצפצפת' : mk === 'later' ? 'מוסיפים כשהמכונה מצפצפת' : '';
+  const markHe = (mk) => mk === '*' ? (RAISIN_MENUS.includes(r.menu) ? 'במתקן הצימוקים והאגוזים' : 'מוסיפים לתבנית כשהמכונה מצפצפת') : mk === 'beep' || mk === 'star' ? 'מוסיפים לתבנית כשהמכונה מצפצפת' : mk === 'later' ? 'מוסיפים כשהמכונה מצפצפת' : '';
   const press = [`<li><kbd>Menu</kbd> עד שמופיע <b>${esc(r.menu)}</b>${r.menu2 ? ` (ובשלב 2: <b>${esc(r.menu2)}</b>)` : ''}</li>`];
   if (isSize) press.push(`<li><kbd>Size</kbd> עד <b dir="ltr">${esc(code)}</b></li>`);
   if (r.crust) press.push(`<li><kbd>Crust</kbd> עד <b>${esc(r.crust)}</b></li>`);
@@ -260,7 +261,7 @@ function recipe(r) {
     } else if (['8', '11', '14'].includes(r.menu)) {
       out.push('<p>בתוכנית הזו מתקן הצימוקים לא פועל: תוספות מכניסים ישר לתבנית בהתחלה.</p>');
     }
-    if (r.cat === 'bread' || r.cat === 'dough') {
+    if (r.menu !== '27' && (r.cat === 'bread' || r.cat === 'dough')) {
       out.push(`<ul class="tips">
         <li>פירות יבשים: חותכים לקוביות של כ-5 מ״מ. פירות מצופים בסוכר נדבקים למתקן.</li>
         <li>אגוזים: קוצצים דק, ולא מגזימים בכמות — הם מחלישים את התפיחה.</li>
@@ -273,7 +274,8 @@ function recipe(r) {
     return out.join('');
   })();
 
-  const inPan = (r.cat === 'bread' || r.cat === 'dough') && r.ing.some((i) => /yeast/i.test(i.en));
+  const starter = r.menu === '27';
+  const inPan = !starter && (r.cat === 'bread' || r.cat === 'dough') && r.ing.some((i) => /yeast/i.test(i.en));
   $('#app').innerHTML = `
   <div class="stack">
     <button class="back" id="back"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>כל המתכונים</button>
@@ -327,7 +329,7 @@ function recipe(r) {
 
     <p class="src">מתוך חוברת ההוראות, עמוד ${r.page}.</p>
   </div>`;
-  $('#back').onclick = () => (history.length > 1 ? history.back() : (location.hash = ''));
+  $('#back').onclick = () => (location.hash = '');
 }
 
 function render() {
