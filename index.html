@@ -58,6 +58,9 @@ input[type=search]{height:54px;border-radius:14px;border:2px solid var(--chip);b
 .card .t b{font-size:19px;line-height:1.3}
 .card .t span{font-size:15px;color:var(--muted)}
 .card svg{flex:none}
+.fav{flex:none;width:48px;height:48px;border-radius:50%;border:2px solid var(--chip);background:#fff;display:flex;align-items:center;justify-content:center;padding:0}
+.fav[aria-pressed=true]{border-color:var(--accent);background:var(--panel)}
+.titlerow{display:flex;align-items:flex-start;gap:12px}.titlerow h1{flex:1}
 .empty{background:var(--panel);border-radius:18px;padding:18px;text-align:center;color:var(--soft)}
 .back{align-self:flex-start;min-height:46px;display:inline-flex;align-items:center;gap:6px;font-size:18px;font-weight:700;color:var(--accent);background:none;border:0;padding:0}
 .seg{display:grid;gap:8px}
@@ -155,6 +158,11 @@ const HE_QTY = (typeof QTY_HE !== 'undefined') ? QTY_HE : {};
 
 const state = { cat: 'all', gluten: 'all', flours: [], extras: [], q: '' };
 const sel = {}; // per recipe: {size, k}
+// Likes are kept on this device only (localStorage).
+let FAV = [];
+try { FAV = JSON.parse(localStorage.getItem('fav') || '[]'); } catch {}
+const saveFav = () => { try { localStorage.setItem('fav', JSON.stringify(FAV)); } catch {} };
+const heart = (on, size = 24) => `<svg aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" fill="${on ? '#9A4A1C' : 'none'}" stroke="#9A4A1C" stroke-width="2.2" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg>`;
 
 function matches(r) {
   if (state.cat !== 'all' && r.cat !== state.cat) return false;
@@ -185,7 +193,7 @@ const timeHe = (s, first) => {
 
 function home() {
   document.title = 'המתכונים של אבא';
-  const list = RECIPES.filter(matches);
+  const list = RECIPES.filter(matches).sort((a, b) => FAV.includes(b.id) - FAV.includes(a.id));
   const active = state.gluten !== 'all' || state.flours.length || state.extras.length;
   $('#app').innerHTML = `
   <div class="stack">
@@ -218,7 +226,7 @@ function home() {
         <a class="card" href="#/r/${r.id}">
           <div class="badge" aria-hidden="true"><small>תפריט</small><span>${esc(r.menu || '—')}</span></div>
           <div class="t"><b>${esc(r.name)}</b><span>${esc(CAT_HE[r.cat])} · ${esc(menuName(r.menu))}${r.time ? ' · ' + esc(timeHe(r.time, true)) : ''}</span></div>
-          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#9A4A1C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
+          ${FAV.includes(r.id) ? heart(true, 22) : ''}<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#9A4A1C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
         </a>`).join('') : '<div class="empty">לא נמצא מתכון. נסו לנקות את הסינון.</div>'}
     </div>
     <p class="src">המתכונים והכמויות מתוך חוברת ההוראות של Panasonic SD-2511.</p>
@@ -283,7 +291,7 @@ function recipe(r) {
     <button class="back" id="back"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>כל המתכונים</button>
     <header>
       <div class="kicker">${esc(CAT_HE[r.cat])}</div>
-      <h1>${esc(r.name)}</h1>
+      <div class="titlerow"><h1>${esc(r.name)}</h1><button class="fav" data-fav="${r.id}" aria-pressed="${FAV.includes(r.id)}" aria-label="אהבתי">${heart(FAV.includes(r.id))}</button></div>
       <p class="lead" dir="ltr" style="text-align:right">${esc(r.en)}</p>
     </header>
 
@@ -343,7 +351,11 @@ document.addEventListener('click', (e) => {
   else if (d.gluten) state.gluten = d.gluten;
   else if (d.flour) state.flours = toggle(state.flours, d.flour);
   else if (d.extra) state.extras = toggle(state.extras, d.extra);
-  else if (b.id === 'clear') Object.assign(state, { cat: 'all', gluten: 'all', flours: [], extras: [], q: '' });
+  else if (d.fav) {
+    FAV = FAV.includes(d.fav) ? FAV.filter((x) => x !== d.fav) : [...FAV, d.fav]; saveFav();
+    b.setAttribute('aria-pressed', FAV.includes(d.fav)); b.innerHTML = heart(FAV.includes(d.fav));
+    return;
+  } else if (b.id === 'clear') Object.assign(state, { cat: 'all', gluten: 'all', flours: [], extras: [], q: '' });
   else if (d.size || d.k) {
     const id = location.hash.match(/^#\/r\/(\d+)/)[1];
     if (d.size) sel[id].size = +d.size; else sel[id].k = +d.k;

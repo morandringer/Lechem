@@ -1,6 +1,6 @@
 // Offline support. Page and recipes.js are network-first so new deploys show up on the next load;
 // everything else (icons, fonts) is cache-first. Bump CACHE when icons change.
-const CACHE = 'lechem-v2';
+const CACHE = 'lechem-v3';
 const CORE = ['./', './recipes.js', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 const FONTS = 'https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@700;900&family=Assistant:wght@400;600;700&display=swap';
 
