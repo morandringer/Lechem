@@ -268,6 +268,7 @@ function recipe(r) {
 
   const extraBox = (() => {
     const out = [];
+    if (r.source) return ''; // web recipes: add-ins are part of the shaping, not the machine
     if (RAISIN_MENUS.includes(r.menu)) {
       out.push('<p><b>יש מתקן צימוקים ואגוזים בתוכנית הזו.</b> שמים את התוספת במתקן לפני Start, והמכונה מוסיפה אותה בזמן הנכון. לא ממלאים יותר מדי.</p>');
       if (r.menu === '4' || r.menu === '21') out.push('<p>בתוכנית Rustic Artisan: עד 100 גרם תוספות בגודל M, עד 125 גרם ב-L, עד 150 גרם ב-XL. דברים לחים ודביקים (גבינה, שוקולד, בצל קצוץ) מכניסים לתבנית כשהמכונה מצפצפת.</p>');
