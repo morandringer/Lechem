@@ -61,8 +61,18 @@ const ing = (i) => {
   return { g: m ? t(m[1]) : null, n: t(name), q: i.qty, m: i.mark || null, en: name };
 };
 
+// Which printed notes block belongs to a recipe (audit: rye notes leaked onto the whole wheat loaves printed on p.33;
+// the p.37 "Gluten and Wheat Free" note leaked onto the plain gluten free loaves).
+const notesFor = (r, section) => {
+  if (/previous page/.test(r.section || '')) return pageNotes[r.page - 1] || [];
+  if (section === 'Gluten Free Bread') return pageNotes[36] || [];
+  return pageNotes[r.page] || [];
+};
+const sectionOf = (r) => /previous page/.test(r.section || '') ? src.find((x) => x.name && x.page === r.page - 1).section : r.section;
+
 let recipes = src.filter((r) => r.name).map((r) => {
   const cat = category(r.page);
+  const section = sectionOf(r);
   // Tear & Share variants print no menu: they use the base Tear & Share dough (menu 19).
   const menu = r.menu ? String(r.menu).split(/,\s*/)[0] : /Tear & Share/.test(r.name) ? '19' : null;
   const ings = r.ingredients.map(ing);
@@ -73,7 +83,7 @@ let recipes = src.filter((r) => r.name).map((r) => {
     page: r.page,
     cat,
     name: t(r.name), en: r.name,
-    section: r.section ? t(r.section) : null,
+    section: section ? t(section) : null,
     menu, menu2: r.menu && String(r.menu).includes(',') ? String(r.menu).split(/,\s*/)[1] : null,
     crust: r.crust || null,
     time: r.time || null,
@@ -81,7 +91,7 @@ let recipes = src.filter((r) => r.name).map((r) => {
     sizes: r.sizes || [],
     ing: ings,
     notes: (r.notes || []).filter(keep).map(t),
-    pageNotes: (pageNotes[r.page] || []).filter(keep).map(t),
+    pageNotes: notesFor(r, section).filter(keep).map(t),
     ...tags(r, cat),
   };
 });
@@ -93,10 +103,17 @@ if (c1 && c2) {
   c1.ing.forEach((i) => (i.g = t('Stage 1 Culture')));
   c2.ing.forEach((i) => (i.g = t('Stage 2')));
   Object.assign(c1, { name: t('Ciabatta'), en: 'Ciabatta', menu2: c2.menu, time: c1.time + ' + ' + c2.time, timer: null,
-    ing: [...c1.ing, ...c2.ing], notes: [...c1.notes, ...c2.notes] });
+    ing: [...c1.ing, ...c2.ing], notes: [...c1.notes, ...c2.notes, t('CIABATTA_TIMER')] });
   recipes = recipes.filter((r) => r !== c2);
 }
 
+// Fruity Spelt marks its fruit * (= raisin dispenser, p.14) but prints menu 15, which has no dispenser.
+// Menu 16 (Speciality Raisin) is the same program with the dispenser, same section, same times.
+const fs15 = recipes.find((r) => r.en === 'Fruity Spelt');
+if (fs15) { fs15.menu = '16'; fs15.notes.unshift(t('FRUITY_SPELT_MENU')); }
+// Rye and White Rolls: the manual's loaf note says "from 80" but this recipe's stage 2 water is 60 mL.
+const rw = recipes.find((r) => r.en === 'Rye and White Rolls');
+if (rw) rw.notes = rw.notes.map((n) => /מ-80 ל-110/.test(n) ? n + ' ' + t('RYE_ROLLS_WATER') : n);
 recipes.forEach((r) => (r.source = null));
 recipes.push(...extra.map((r) => ({ ...r, ...tags({ ingredients: r.ing.map((i) => ({ name: i.en })) }, r.cat) })));
 recipes.forEach((r, i) => (r.id = String(i + 1)));
