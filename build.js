@@ -118,6 +118,10 @@ if (rw) rw.notes = rw.notes.map((n) => /מ-80 ל-110/.test(n) ? n + ' ' + t('RYE
 recipes.forEach((r) => (r.source = null));
 recipes.push(...extra.map((r) => ({ ...r, ...tags({ ingredients: r.ing.map((i) => ({ name: i.en })) }, r.cat), ...(r.gf != null ? { gf: r.gf } : {}) })));
 recipes.forEach((r, i) => (r.id = String(i + 1)));
+// Not sold in Israel (checked Dec 2026): UK brand bread mixes, and the flavoured loaves that are built on "one quantity of chosen mix".
+// Dropped after ids are given, so ids (likes, links) stay the same.
+const NOT_IN_ISRAEL = /^(Glutafin|Juvela|Doves Farm|Sainsbury's)/;
+recipes = recipes.filter((r) => !(NOT_IN_ISRAEL.test(r.en) || (r.page === 36 && r.cat === 'gf')));
 
 if (missing.size) {
   console.error('Missing Hebrew for ' + missing.size + ' strings:\n' + [...missing].join('\n'));
