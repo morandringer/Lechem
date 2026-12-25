@@ -116,7 +116,7 @@ if (fs15) { fs15.menu = '16'; fs15.notes.unshift(t('FRUITY_SPELT_MENU')); }
 const rw = recipes.find((r) => r.en === 'Rye and White Rolls');
 if (rw) rw.notes = rw.notes.map((n) => /מ-80 ל-110/.test(n) ? n + ' ' + t('RYE_ROLLS_WATER') : n);
 recipes.forEach((r) => (r.source = null));
-recipes.push(...extra.map((r) => ({ ...r, ...tags({ ingredients: r.ing.map((i) => ({ name: i.en })) }, r.cat) })));
+recipes.push(...extra.map((r) => ({ ...r, ...tags({ ingredients: r.ing.map((i) => ({ name: i.en })) }, r.cat), ...(r.gf != null ? { gf: r.gf } : {}) })));
 recipes.forEach((r, i) => (r.id = String(i + 1)));
 
 if (missing.size) {

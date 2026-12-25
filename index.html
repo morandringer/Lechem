@@ -269,7 +269,7 @@ function recipe(r) {
   else if (m.crust) press.push(step('Crust', m.crust === true ? 'לפי הטעם' : esc(crust), m.crust === true ? '' : 'לפי הטעם', true));
   if (usesTimerPad) press.push(step('Timer', 'לזמן שבמתכון', '', true));
   press.push(step('Start', 'מתחילים', 'זמן: ' + esc(r.time ? timeHe(r.time) : m.total ? timeHe(m.total) : '—'), true),
-    step('Stop', 'כשמצפצף 8 פעמים', 'בסוף התוכנית', true));
+    step('Stop', esc(r.stop || 'כשמצפצף 8 פעמים'), r.stop ? '' : 'בסוף התוכנית', true));
 
   const extraBox = (() => {
     const out = [];
