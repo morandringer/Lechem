@@ -107,7 +107,7 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '
 
 const CATS = [['all', 'הכל'], ['bread', 'לחמים'], ['gf', 'ללא גלוטן'], ['dough', 'בצקים'], ['cake', 'עוגות'], ['jam', 'ריבות'], ['compote', 'קומפוטים']];
 const CAT_HE = Object.fromEntries(CATS);
-const FLOURS = [['white', 'לבן'], ['wholemeal', 'מלא'], ['brown', 'חום'], ['granary', 'גרנרי'], ['rye', 'שיפון'], ['spelt', 'כוסמין'], ['gf', 'ללא גלוטן'], ['corn', 'תירס']];
+const FLOURS = [['white', 'לבן'], ['wholemeal', 'מלא'], ['brown', 'חום'], ['granary', 'גרנרי'], ['rye', 'שיפון'], ['spelt', 'כוסמין'], ['gf', 'ללא גלוטן'], ['corn', 'תירס'], ['teff', 'טף']];
 const EXTRAS = [['fruit', 'פירות יבשים'], ['nuts', 'אגוזים'], ['seeds', 'זרעים'], ['cheese', 'גבינה'], ['olives', 'זיתים'], ['chocolate', 'שוקולד'], ['meat', 'בייקון / נקניק'], ['herbs', 'עשבי תיבול']];
 const SIZE_HE = { M: 'בינוני', L: 'גדול', XL: 'ענק' };
 const SIZE_LABEL = { 'Gluten Free Mix': 'תערובת ללא גלוטן', 'Fibre Mix': 'תערובת סיבים', 'Bread Mix': 'תערובת לחם', 'Fibre Bread Mix': 'תערובת לחם סיבים', 'Brown Bread Flour': 'קמח לחם חום', 'White Bread Flour': 'קמח לחם לבן' };
@@ -268,7 +268,7 @@ function recipe(r) {
   if (r.crust) press.push(step('Crust', `<span dir="ltr">${esc(r.crust)}</span>`, '', true));
   else if (m.crust) press.push(step('Crust', m.crust === true ? 'לפי הטעם' : esc(crust), m.crust === true ? '' : 'לפי הטעם', true));
   if (usesTimerPad) press.push(step('Timer', 'לזמן שבמתכון', '', true));
-  press.push(step('Start', 'מתחילים', 'זמן: ' + esc(r.time ? timeHe(r.time) : m.total || '—'), true),
+  press.push(step('Start', 'מתחילים', 'זמן: ' + esc(r.time ? timeHe(r.time) : m.total ? timeHe(m.total) : '—'), true),
     step('Stop', 'כשמצפצף 8 פעמים', 'בסוף התוכנית', true));
 
   const extraBox = (() => {
@@ -337,7 +337,7 @@ function recipe(r) {
       </div>
       ${s.k > 1 ? `<p class="hint">הכמויות מוכפלות ב-${s.k} — לקניות ולהכנה של ${s.k} סבבים. המכונה מכינה סבב אחד בכל פעם, לא שמים יותר בתבנית.</p>` : ''}
       ${inPan ? '<p class="hint">סדר ההכנסה לתבנית: שמרים בתחתית, מעליהם כל היבשים (קמח, סוכר, מלח…), ובסוף המים והנוזלים. את הקמח שוקלים במשקל.</p>' : ''}
-      ${waterHint && r.ing.some((i) => /water/i.test(i.en)) ? `<p class="hint">${waterHint} (לפי החוברת, עמוד 12)</p>` : ''}
+      ${waterHint && !r.source && r.ing.some((i) => /water/i.test(i.en)) ? `<p class="hint">${waterHint} (לפי החוברת, עמוד 12)</p>` : ''}
       <div class="box">
         ${groups.map((g) => `${g.g ? `<div class="gh">${esc(g.g)}</div>` : ''}${g.items.map((i) => `
           <div class="row"><span class="n">${esc(i.n)}${markHe(i.m) ? `<em>${markHe(i.m)}</em>` : ''}</span><span class="q">${esc(qty(i.q[Math.min(s.size, i.q.length - 1)], s.k))}</span></div>`).join('')}`).join('')}

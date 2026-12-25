@@ -32,6 +32,7 @@ const FLOURS = [
   ['spelt', /spelt/i],
   ['gf', /gluten free|wheat free/i],
   ['corn', /corn ?meal|polenta|maize/i],
+  ['teff', /teff/i],
 ];
 const EXTRAS = [
   ['fruit', /raisin|sultana|dried fruit|apricot|date|cherr|currant|mixed peel|cranberr|fig|mango chutney/i],
